@@ -120,10 +120,15 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     .home-section-heading h2{font-size:clamp(42px,5.6vw,66px)}
     .home-section-heading>p{max-width:390px;margin:0 0 5px;color:#a1a1aa;font-size:13px;line-height:1.8}
     .home-chapter-gallery{display:flex;flex-direction:column;gap:18px}
-    .home-chapter-card{display:flex;flex-direction:column;background:#141417;border:1px solid #29292e;overflow:hidden}
-    .home-chapter-card.reverse{flex-direction:column}
-    .home-chapter-card.reverse .home-chapter-photo{order:0}
-    .home-chapter-photo{display:block;width:100%;height:clamp(230px,34vw,390px);flex:none;background-position:center;background-size:cover;filter:grayscale(.78) contrast(1.08);transition:filter .35s,transform .5s}
+    .home-chapter-card{display:grid;grid-template-columns:1fr 1fr;min-height:290px;background:#141417;border:1px solid #29292e;overflow:hidden}
+    .home-chapter-card:not(.reverse) .home-chapter-photo{order:2}
+    .home-chapter-card:not(.reverse) .home-chapter-copy{order:1}
+    .home-chapter-card.reverse .home-chapter-photo{order:1}
+    .home-chapter-card.reverse .home-chapter-copy{order:2}
+    .home-chapter-photo{display:block;width:100%;height:100%;min-height:290px;background-position:center;background-size:cover;filter:grayscale(.78) contrast(1.08);transition:filter .35s,transform .5s}
+    .home-chapter-card.home-chapter-featured{display:block;position:relative;min-height:360px;border:0}
+    .home-chapter-featured .home-chapter-photo{height:360px;min-height:360px;filter:grayscale(.45) contrast(1.08)}
+    .home-chapter-featured .home-chapter-copy{position:absolute;inset:auto 0 0;padding:34px;background:linear-gradient(0deg,#09090bf2 0%,#09090bba 62%,transparent 100%)}
     .home-chapter-card:hover .home-chapter-photo{filter:grayscale(.2) contrast(1.05);transform:scale(1.025)}
     .photo-struggle{background-image:url('https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=1200&q=85')}
     .photo-nonconformity{background-image:url('https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1200&q=85')}
@@ -165,13 +170,17 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       .home-section-heading{display:block;margin-bottom:27px}
       .home-section-heading h2{font-size:46px}
       .home-section-heading>p{margin-top:17px;font-size:12px}
-      .home-chapter-gallery{gap:15px}
-      .home-chapter-photo{height:clamp(185px,55vw,245px);background-position:center 42%}
-      .home-chapter-copy{gap:9px;padding:19px 18px 20px}
-      .home-chapter-number{font-size:7px;letter-spacing:.13em}
-      .home-chapter-copy h3{font-size:26px}
-      .home-chapter-copy p{font-size:11px;line-height:1.7}
-      .home-chapter-arrow{font-size:18px}
+      .home-chapter-gallery{gap:12px}
+      .home-chapter-card,.home-chapter-card.reverse{grid-template-columns:1fr 1fr;min-height:205px}
+      .home-chapter-photo{height:100%;min-height:205px;background-position:center 42%}
+      .home-chapter-copy{gap:8px;padding:14px 11px;justify-content:center}
+      .home-chapter-number{font-size:6px;letter-spacing:.08em;line-height:1.5}
+      .home-chapter-copy h3{font-size:clamp(17px,5vw,23px)}
+      .home-chapter-copy p{font-size:10px;line-height:1.55}
+      .home-chapter-arrow{font-size:16px}
+      .home-chapter-card.home-chapter-featured{display:block;min-height:260px}
+      .home-chapter-featured .home-chapter-photo{height:260px;min-height:260px}
+      .home-chapter-featured .home-chapter-copy{padding:20px 16px}
       .home-chapter-note{font-size:9px}
       .home-closing{padding:68px 20px 92px}
       .home-closing h2{font-size:clamp(39px,10.5vw,56px)}
@@ -182,7 +191,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       .home-hero h1{font-size:clamp(45px,12vw,58px)}
       .home-identity{font-size:15px}
       .home-chapters{padding-left:13px;padding-right:13px}
-      .home-chapter-copy{padding-left:15px;padding-right:15px}
+      .home-chapter-copy{padding:11px 8px}
+      .home-chapter-copy p{font-size:9px}
+      .home-chapter-featured .home-chapter-copy{padding:18px 14px}
     }
     @media(prefers-reduced-motion:reduce){
       :global(html){scroll-behavior:auto}
