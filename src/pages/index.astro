@@ -43,55 +43,26 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         <p>Моја прича се не завршава на једном ставу. Она се гради кроз борбу, преиспитивање, трагање за собом и одлуку да живим у складу са оним у шта верујем.</p>
       </div>
 
-      <div class="home-chapter-list">
-        <article class="home-chapter">
-          <span class="home-chapter-number">01</span>
-          <span class="home-chapter-copy">
-            <span class="home-chapter-label">ЛИЧНО И ЖИВОТНО ИСКУСТВО</span>
-            <strong>МОЈА БОРБА</strong>
-            <small>Борба која није почела на улици, већ много раније — у мени, у породици и у питањима која нисам престао да постављам.</small>
-          </span>
-          <span class="home-chapter-arrow">↗</span>
+      <div class="home-chapter-gallery">
+        <article class="home-chapter-card">
+          <div class="home-chapter-photo photo-struggle" role="img" aria-label="Људи окупљени на улици"></div>
+          <div class="home-chapter-copy"><span class="home-chapter-number">01 / ЛИЧНО И ЖИВОТНО ИСКУСТВО</span><h3>МОЈА БОРБА</h3><p>Борба која није почела на улици, већ много раније — у мени, у породици и у питањима која нисам престао да постављам.</p><span class="home-chapter-arrow">↗</span></div>
         </article>
-
-        <article class="home-chapter">
-          <span class="home-chapter-number">02</span>
-          <span class="home-chapter-copy">
-            <span class="home-chapter-label">ОДБИЈАЊЕ НАМЕТНУТИХ ОБРАЗАЦА</span>
-            <strong>НЕКОНФОРМИЗАМ</strong>
-            <small>Не прихватам правила само зато што постоје. Желим да разумем, преиспитам и изаберем сопствени пут.</small>
-          </span>
-          <span class="home-chapter-arrow">↗</span>
+        <article class="home-chapter-card reverse">
+          <div class="home-chapter-photo photo-nonconformity" role="img" aria-label="Урбани зид са графитима"></div>
+          <div class="home-chapter-copy"><span class="home-chapter-number">02 / ОДБИЈАЊЕ НАМЕТНУТИХ ОБРАЗАЦА</span><h3>НЕКОНФОРМИЗАМ</h3><p>Не прихватам правила само зато што постоје. Желим да разумем, преиспитам и изаберем сопствени пут.</p><span class="home-chapter-arrow">↗</span></div>
         </article>
-
-        <article class="home-chapter">
-          <span class="home-chapter-number">03</span>
-          <span class="home-chapter-copy">
-            <span class="home-chapter-label">ОСТАТИ ВЕРАН СЕБИ</span>
-            <strong>АУТЕНТИЧНОСТ</strong>
-            <small>Живети у складу са сопственим вредностима, без одрицања од себе ради туђег прихватања.</small>
-          </span>
-          <span class="home-chapter-arrow">↗</span>
+        <article class="home-chapter-card">
+          <div class="home-chapter-photo photo-authenticity" role="img" aria-label="Усамљена фигура на планинском врху"></div>
+          <div class="home-chapter-copy"><span class="home-chapter-number">03 / ОСТАТИ ВЕРАН СЕБИ</span><h3>АУТЕНТИЧНОСТ</h3><p>Живети у складу са сопственим вредностима, без одрицања од себе ради туђег прихватања.</p><span class="home-chapter-arrow">↗</span></div>
         </article>
-
-        <article class="home-chapter">
-          <span class="home-chapter-number">04</span>
-          <span class="home-chapter-copy">
-            <span class="home-chapter-label">СТАВ КОЈИ ПОКРЕЋЕ</span>
-            <strong>БУНТОВНОСТ</strong>
-            <small>Бунт није поза нити побуна ради побуне. То је храброст да кажем не ономе што сматрам погрешним и да нешто предузмем.</small>
-          </span>
-          <span class="home-chapter-arrow">↗</span>
+        <article class="home-chapter-card reverse">
+          <div class="home-chapter-photo photo-rebellion" role="img" aria-label="Силуета људи окупљених заједно"></div>
+          <div class="home-chapter-copy"><span class="home-chapter-number">04 / СТАВ КОЈИ ПОКРЕЋЕ</span><h3>БУНТОВНОСТ</h3><p>Бунт није поза нити побуна ради побуне. То је храброст да кажем не ономе што сматрам погрешним и да нешто предузмем.</p><span class="home-chapter-arrow">↗</span></div>
         </article>
-
-        <article class="home-chapter home-chapter-featured">
-          <span class="home-chapter-number">05</span>
-          <span class="home-chapter-copy">
-            <span class="home-chapter-label">ИДЕЈА КОЈА ЈЕ ИЗРАСЛА ИЗ МОГ ПУТА</span>
-            <strong>ЈУНАЧКО СРЦЕ</strong>
-            <small>Маркетинг, стварање и подршка људима који се усуђују да покрену промену.</small>
-          </span>
-          <span class="home-chapter-arrow">↗</span>
+        <article class="home-chapter-card home-chapter-featured">
+          <div class="home-chapter-photo photo-heart" role="img" aria-label="Вук у природном окружењу"></div>
+          <div class="home-chapter-copy"><span class="home-chapter-number">05 / ИДЕЈА КОЈА ЈЕ ИЗРАСЛА ИЗ МОГ ПУТА</span><h3>ЈУНАЧКО СРЦЕ</h3><p>Маркетинг, стварање и подршка људима који се усуђују да покрену промену.</p><span class="home-chapter-arrow">↗</span></div>
         </article>
       </div>
       <p class="home-chapter-note">Ово су уводи у поглавља. Свако ће добити своју засебну страницу и посебан модул у наредним фазама израде.</p>
@@ -148,16 +119,23 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     .home-section-heading{display:flex;justify-content:space-between;align-items:end;gap:55px;margin-bottom:42px}
     .home-section-heading h2{font-size:clamp(42px,5.6vw,66px)}
     .home-section-heading>p{max-width:390px;margin:0 0 5px;color:#a1a1aa;font-size:13px;line-height:1.8}
-    .home-chapter-list{border-top:1px solid #34343a}
-    .home-chapter{display:grid;grid-template-columns:58px 1fr 30px;gap:18px;align-items:start;padding:27px 10px;border-bottom:1px solid #34343a;transition:background .2s,padding .2s}
-    .home-chapter:hover{background:#151519;padding-left:17px;padding-right:17px}
-    .home-chapter-number{padding-top:4px;color:var(--accent);font-size:10px;font-weight:800;letter-spacing:.12em}
-    .home-chapter-copy{display:flex;flex-direction:column;gap:7px}
-    .home-chapter-label{color:#a1a1aa;font-size:8px;font-weight:800;letter-spacing:.18em}
-    .home-chapter-copy strong{color:#f4f4f5;font:800 clamp(21px,3vw,30px)/1.1 'Oswald','Arial Narrow',sans-serif;letter-spacing:.01em}
-    .home-chapter-copy small{max-width:680px;color:#a1a1aa;font-size:12px;line-height:1.7}
-    .home-chapter-arrow{color:var(--red);font-size:21px}
-    .home-chapter-featured{background:linear-gradient(90deg,#241313,#111114 75%);border-bottom-color:#6b2929}
+    .home-chapter-gallery{display:flex;flex-direction:column;gap:18px}
+    .home-chapter-card{display:grid;grid-template-columns:1.12fr .88fr;min-height:270px;background:#141417;border:1px solid #29292e;overflow:hidden}
+    .home-chapter-card.reverse{grid-template-columns:.88fr 1.12fr}
+    .home-chapter-card.reverse .home-chapter-photo{order:2}
+    .home-chapter-photo{min-height:270px;background-position:center;background-size:cover;filter:grayscale(.78) contrast(1.08);transition:filter .35s,transform .5s}
+    .home-chapter-card:hover .home-chapter-photo{filter:grayscale(.2) contrast(1.05);transform:scale(1.025)}
+    .photo-struggle{background-image:url('https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=1200&q=85')}
+    .photo-nonconformity{background-image:url('https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1200&q=85')}
+    .photo-authenticity{background-image:url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1200&q=85')}
+    .photo-rebellion{background-image:url('https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=85')}
+    .photo-heart{background-image:url('https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=1200&q=85')}
+    .home-chapter-copy{position:relative;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:12px;padding:32px}
+    .home-chapter-number{color:var(--accent);font-size:8px;font-weight:850;letter-spacing:.16em}
+    .home-chapter-copy h3{margin:0;color:#f4f4f5;font:850 clamp(25px,3vw,36px)/1.05 'Oswald','Arial Narrow',sans-serif}
+    .home-chapter-copy p{max-width:390px;margin:0;color:#b7b7c0;font-size:12px;line-height:1.8}
+    .home-chapter-arrow{color:var(--red);font-size:22px}
+    .home-chapter-featured{background:linear-gradient(110deg,#251315,#141417 80%);border-color:#562629}
     .home-chapter-featured .home-chapter-number,.home-chapter-featured .home-chapter-arrow{color:var(--red)}
     .home-chapter-note{margin:20px 0 0;color:#71717a;font-size:10px;line-height:1.7}
     .home-closing{padding:95px 22px 110px;text-align:center;background:radial-gradient(ellipse at 50% 0%,#321517 0%,#111114 58%,#09090b 100%);border-top:1px solid #34343a}
@@ -187,11 +165,14 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       .home-section-heading{display:block;margin-bottom:27px}
       .home-section-heading h2{font-size:46px}
       .home-section-heading>p{margin-top:17px;font-size:12px}
-      .home-chapter{grid-template-columns:30px 1fr 19px;gap:10px;padding:22px 3px}
-      .home-chapter:hover{padding-left:3px;padding-right:3px}
-      .home-chapter-label{font-size:7px;letter-spacing:.13em}
-      .home-chapter-copy strong{font-size:23px}
-      .home-chapter-copy small{font-size:11px;line-height:1.6}
+      .home-chapter-gallery{gap:15px}
+      .home-chapter-card,.home-chapter-card.reverse{display:flex;flex-direction:column;min-height:0}
+      .home-chapter-card.reverse .home-chapter-photo{order:0}
+      .home-chapter-photo{width:100%;min-height:0;height:clamp(165px,49vw,220px);flex:none;background-position:center 42%}
+      .home-chapter-copy{gap:9px;padding:19px 18px 20px}
+      .home-chapter-number{font-size:7px;letter-spacing:.13em}
+      .home-chapter-copy h3{font-size:26px}
+      .home-chapter-copy p{font-size:11px;line-height:1.7}
       .home-chapter-arrow{font-size:18px}
       .home-chapter-note{font-size:9px}
       .home-closing{padding:68px 20px 92px}
@@ -203,7 +184,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       .home-hero h1{font-size:clamp(45px,12vw,58px)}
       .home-identity{font-size:15px}
       .home-chapters{padding-left:13px;padding-right:13px}
-      .home-chapter{grid-template-columns:25px 1fr 16px;gap:8px}
+      .home-chapter-copy{padding-left:15px;padding-right:15px}
     }
     @media(prefers-reduced-motion:reduce){
       :global(html){scroll-behavior:auto}
