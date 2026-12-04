@@ -120,10 +120,10 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     .home-section-heading h2{font-size:clamp(42px,5.6vw,66px)}
     .home-section-heading>p{max-width:390px;margin:0 0 5px;color:#a1a1aa;font-size:13px;line-height:1.8}
     .home-chapter-gallery{display:flex;flex-direction:column;gap:18px}
-    .home-chapter-card{display:grid;grid-template-columns:1.12fr .88fr;min-height:270px;background:#141417;border:1px solid #29292e;overflow:hidden}
-    .home-chapter-card.reverse{grid-template-columns:.88fr 1.12fr}
-    .home-chapter-card.reverse .home-chapter-photo{order:2}
-    .home-chapter-photo{min-height:270px;background-position:center;background-size:cover;filter:grayscale(.78) contrast(1.08);transition:filter .35s,transform .5s}
+    .home-chapter-card{display:flex;flex-direction:column;background:#141417;border:1px solid #29292e;overflow:hidden}
+    .home-chapter-card.reverse{flex-direction:column}
+    .home-chapter-card.reverse .home-chapter-photo{order:0}
+    .home-chapter-photo{display:block;width:100%;height:clamp(230px,34vw,390px);flex:none;background-position:center;background-size:cover;filter:grayscale(.78) contrast(1.08);transition:filter .35s,transform .5s}
     .home-chapter-card:hover .home-chapter-photo{filter:grayscale(.2) contrast(1.05);transform:scale(1.025)}
     .photo-struggle{background-image:url('https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=1200&q=85')}
     .photo-nonconformity{background-image:url('https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1200&q=85')}
@@ -166,9 +166,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       .home-section-heading h2{font-size:46px}
       .home-section-heading>p{margin-top:17px;font-size:12px}
       .home-chapter-gallery{gap:15px}
-      .home-chapter-card,.home-chapter-card.reverse{display:flex;flex-direction:column;min-height:0}
-      .home-chapter-card.reverse .home-chapter-photo{order:0}
-      .home-chapter-photo{width:100%;min-height:0;height:clamp(165px,49vw,220px);flex:none;background-position:center 42%}
+      .home-chapter-photo{height:clamp(185px,55vw,245px);background-position:center 42%}
       .home-chapter-copy{gap:9px;padding:19px 18px 20px}
       .home-chapter-number{font-size:7px;letter-spacing:.13em}
       .home-chapter-copy h3{font-size:26px}
