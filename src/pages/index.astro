@@ -3,134 +3,211 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 ---
 
 <BaseLayout
-  title="Јовица Вратница — Пишем. Делујем. Повезујем."
-  description="Лични пут, борба за вредности и Јуначко Срце — идеја која покреће људе и промене."
+  title="Јовица Вратница — Срцем се водим. Норме не следим."
+  description="Ја сам бунтовник, неконформиста и филозоф идеала који живи и ствара срцем. Моја прича о слободи, истини, аутентичности и смислу."
 >
-  <main class="home">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-photo" aria-hidden="true"></div>
-      <div class="hero-shade" aria-hidden="true"></div>
-      <div class="hero-content">
-        <p class="eyebrow">БУНТОВНИК <i></i> ФИЛОЗОФ <i></i> ИДЕАЛИСТА</p>
-        <h1 id="hero-title">СРЦЕМ СЕ ВОДИМ,<br /><em>НОРМЕ НЕ СЛЕДИМ.</em></h1>
-        <p class="hero-line">Док су многи следили уобичајене стазе,<br class="desktop-break" /> ја сам крчио сопствени пут.</p>
-        <p class="hero-signature">Пишем. Делујем. Повезујем.</p>
-        <a class="hero-link" href="#tri-price">УПОЗНАЈ МОЈУ ПРИЧУ <span>↓</span></a>
+  <main class="home-page">
+    <section class="home-hero" aria-labelledby="home-title">
+      <div class="home-hero-image" aria-hidden="true"></div>
+      <div class="home-hero-overlay" aria-hidden="true"></div>
+      <div class="home-hero-content">
+        <p class="home-eyebrow"><span></span> ЈОВИЦА ВРАТНИЦА · ЛИЧНА ПРИЧА</p>
+        <h1 id="home-title">СРЦЕМ СЕ ВОДИМ.<br /><em>НОРМЕ НЕ СЛЕДИМ.</em></h1>
+        <p class="home-identity">Ја сам бунтовник, неконформиста и филозоф идеала који живи и ствара срцем.</p>
+        <p class="home-intro">Моја животна прича није прича о уклапању у друштвене обрасце, већ о непрестаном трагању за слободом, истином и смислом.</p>
+        <a class="home-primary-link" href="#moja-prica">УПОЗНАЈ МОЈУ ПРИЧУ <span>↓</span></a>
       </div>
-      <span class="hero-index">01 — ЛИЧНИ ПУТ · УВЕРЕЊА · ДЕЛА</span>
+      <span class="home-hero-index">01 — СТАВ · СЛОБОДА · АУТЕНТИЧНОСТ</span>
+      <span class="home-vertical-note">СВОЈИМ ПУТЕМ</span>
     </section>
 
-    <section class="paths" id="tri-price" aria-labelledby="paths-title">
-      <div class="section-intro">
-        <p class="section-kicker">ДВА ПОГЛАВЉА. ЈЕДАН ЖИВОТНИ ПУТ.</p>
-        <h2 id="paths-title">МОЈ ПУТ. МОЈ <em>БУНТ.</em></h2>
-        <p>Прво упознајеш човека који је изабрао сопствени пут. Затим откриваш бунт који га прати кроз живот — и разлог због ког никада није престао да преиспитује наметнута правила.</p>
+    <section class="home-manifesto" id="moja-prica" aria-label="Мој животни став">
+      <p class="home-section-kicker">МОЈ ЖИВОТНИ СТАВ</p>
+      <div class="home-manifesto-grid">
+        <h2>НЕ ТРАЖИМ<br />МЕСТО У <em>КАЛУПУ.</em></h2>
+        <div class="home-manifesto-copy">
+          <p>У свету где многи следе уобичајене стазе, храбро, корак по корак, крочим властитим путем, одбијајући да се стопим са сивилом уобичајености.</p>
+          <p>Док су други тежили сигурности, прихватању и уклапању, ја сам одлучио да следим своје срце.</p>
+          <p>Мој живот није био праволинијски пут, нити потрага за лакшим путем, сигурношћу или уклапањем. Био је попут вртлога непредвидивог бунта и непрекидне потраге за истинском срећом, аутентичношћу и смислом, уз одговорност према себи и свету у ком живим.</p>
+        </div>
       </div>
-
-      <div class="path-grid">
-        <a class="path-card path-one" href="./moja-prica/">
-          <div class="path-top"><span>01</span><span class="symbol">↗</span></div>
-          <div class="path-bottom">
-            <p class="path-kicker">ЛИЧНА ПРИЧА</p>
-            <h3>СОПСТВЕНИМ<br /><em>ПУТЕМ.</em></h3>
-            <p class="path-description">Одрастање, први утицаји и одлука да слушам своје срце, уместо да живим по туђим мерилима.</p>
-            <span class="path-cta">УПОЗНАЈ МОЈ ПУТ <b>↗</b></span>
-          </div>
-          <span class="path-watermark">I</span>
-        </a>
-
-        <a class="path-card path-two" href="./moj-bunt/">
-          <div class="path-top"><span>02</span><span class="symbol">✳</span></div>
-          <div class="path-bottom">
-            <p class="path-kicker">МОЈ ЖИВОТНИ СТАВ</p>
-            <h3>МОЈ<br /><em>БУНТ.</em></h3>
-            <p class="path-description">Бунт против наметнутих норми, страха и ћутања. Борба за слободу да свако пронађе и следи свој пут.</p>
-            <span class="path-cta">УПОЗНАЈ МОЈ БУНТ <b>↗</b></span>
-          </div>
-          <span class="path-watermark">II</span>
-        </a>
-      </div>
+      <div class="home-manifesto-signature"><span></span> НЕ ПРИСТАЈЕМ ДА ЖИВИМ ТУЂИ ЖИВОТ.</div>
     </section>
 
-    <section class="closing">
-      <p class="section-kicker">ИЗ МОГ БУНТА НАСТАЛА ЈЕ ИДЕЈА.</p>
+    <section class="home-chapters" aria-labelledby="chapters-title">
+      <div class="home-section-heading">
+        <div>
+          <p class="home-section-kicker">ЈЕДАН ЖИВОТ. ВИШЕ ПОГЛАВЉА.</p>
+          <h2 id="chapters-title">УПОЗНАЈ МОЈ <em>ПУТ.</em></h2>
+        </div>
+        <p>Моја прича се не завршава на једном ставу. Она се гради кроз борбу, преиспитивање, трагање за собом и одлуку да живим у складу са оним у шта верујем.</p>
+      </div>
+
+      <div class="home-chapter-list">
+        <a class="home-chapter" href="#moja-borba" id="poglavlje-borba">
+          <span class="home-chapter-number">01</span>
+          <span class="home-chapter-copy">
+            <span class="home-chapter-label">ЛИЧНО И ЖИВОТНО ИСКУСТВО</span>
+            <strong>МОЈА БОРБА</strong>
+            <small>Борба која није почела на улици, већ много раније — у мени, у породици и у питањима која нисам престао да постављам.</small>
+          </span>
+          <span class="home-chapter-arrow">↗</span>
+        </a>
+
+        <a class="home-chapter" href="#nekonformizam" id="poglavlje-nekonformizam">
+          <span class="home-chapter-number">02</span>
+          <span class="home-chapter-copy">
+            <span class="home-chapter-label">ОДБИЈАЊЕ НАМЕТНУТИХ ОБРАЗАЦА</span>
+            <strong>НЕКОНФОРМИЗАМ</strong>
+            <small>Не прихватам правила само зато што постоје. Желим да разумем, преиспитам и изаберем сопствени пут.</small>
+          </span>
+          <span class="home-chapter-arrow">↗</span>
+        </a>
+
+        <a class="home-chapter" href="#autenticnost" id="poglavlje-autenticnost">
+          <span class="home-chapter-number">03</span>
+          <span class="home-chapter-copy">
+            <span class="home-chapter-label">ОСТАТИ ВЕРАН СЕБИ</span>
+            <strong>АУТЕНТИЧНОСТ</strong>
+            <small>Живети у складу са сопственим вредностима, без одрицања од себе ради туђег прихватања.</small>
+          </span>
+          <span class="home-chapter-arrow">↗</span>
+        </a>
+
+        <a class="home-chapter" href="#buntovnost" id="poglavlje-buntovnost">
+          <span class="home-chapter-number">04</span>
+          <span class="home-chapter-copy">
+            <span class="home-chapter-label">СТАВ КОЈИ ПОКРЕЋЕ</span>
+            <strong>БУНТОВНОСТ</strong>
+            <small>Бунт није поза нити побуна ради побуне. То је храброст да кажем не ономе што сматрам погрешним и да нешто предузмем.</small>
+          </span>
+          <span class="home-chapter-arrow">↗</span>
+        </a>
+
+        <a class="home-chapter home-chapter-featured" href="#junacko-srce" id="poglavlje-junacko-srce">
+          <span class="home-chapter-number">05</span>
+          <span class="home-chapter-copy">
+            <span class="home-chapter-label">ИДЕЈА КОЈА ЈЕ ИЗРАСЛА ИЗ МОГ ПУТА</span>
+            <strong>ЈУНАЧКО СРЦЕ</strong>
+            <small>Маркетинг, стварање и подршка људима који се усуђују да покрену промену.</small>
+          </span>
+          <span class="home-chapter-arrow">↗</span>
+        </a>
+      </div>
+      <p class="home-chapter-note">Ово су уводи у поглавља. Свако ће добити своју засебну страницу и посебан модул у наредним фазама израде.</p>
+    </section>
+
+    <section class="home-closing" id="junacko-srce">
+      <p class="home-section-kicker">ИЗ ЛИЧНОГ СТАВА У КОНКРЕТНО ДЕЛОВАЊЕ</p>
       <h2>ЈА САМ ТУ ЗА ОНЕ<br /><em>КОЈИ СЕ УСУДЕ.</em></h2>
-      <p>Јуначко срце је за оне који мисле својом главом, покрећу добре идеје и не пристају на равнодушност.</p>
-      <a href="./junacko-srce/" class="closing-link">УПОЗНАЈ ЈУНАЧКО СРЦЕ <span>↗</span></a>
+      <p>Не желим да говорим људима шта треба да буду. Желим да пружим подршку онима који су већ одлучили да нешто покрену.</p>
+      <a href="./junacko-srce/">УПОЗНАЈ ЈУНАЧКО СРЦЕ <span>↗</span></a>
     </section>
   </main>
 
   <style>
-    :global(html){scroll-behavior:smooth}
-    :global(body){background:#090909!important;color:#f4f4f4!important}
-    .home{--red:#ed2934;--ink:#f4f4f4;--muted:#b7b7b7;background:#090909;color:var(--ink);overflow:hidden}
-    .hero{min-height:min(850px,calc(100svh - 68px));height:calc(100svh - 68px);max-height:900px;position:relative;display:flex;align-items:center;padding:70px max(24px,calc((100vw - 1120px)/2));isolation:isolate;background:#101010}
-    .hero-photo{position:absolute;z-index:-2;inset:0;background:url('/-jovica-vratnica/images/jovica-uvod.jpg') center 42%/cover no-repeat;filter:grayscale(1);opacity:.66}
-    .hero-shade{position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,#050505ed 0%,#050505b8 48%,#05050535 100%),linear-gradient(0deg,#090909 0%,transparent 25%)}
-    .hero-content{width:min(100%,900px);padding:40px 0}
-    .eyebrow,.section-kicker,.path-kicker{font-size:10px;font-weight:850;letter-spacing:.2em}
-    .eyebrow{color:#eee;margin:0 0 25px}
-    .eyebrow i{display:inline-block;width:5px;height:5px;margin:0 9px 2px;background:var(--red);border-radius:50%}
-    .hero h1{margin:0;font:900 clamp(54px,8.7vw,112px)/.9 'Barlow Condensed','Arial Narrow',sans-serif;letter-spacing:-.035em}
-    .hero h1 em,.section-intro h2 em,.path-card h3 em,.closing h2 em{font-style:normal;color:var(--red)}
-    .hero-line{margin:28px 0 12px;color:#f0f0f0;font-size:clamp(15px,1.8vw,20px);font-weight:750;line-height:1.55}
-    .hero-signature{margin:0;color:#aaa;font-size:12px;letter-spacing:.12em;font-weight:700}
-    .hero-link{display:inline-flex;align-items:center;gap:22px;margin-top:34px;padding:14px 18px;border:1px solid #777;color:#fff;font-size:9px;font-weight:850;letter-spacing:.15em}
-    .hero-link span{color:var(--red);font-size:17px}
-    .hero-index{position:absolute;left:max(24px,calc((100vw - 1120px)/2));bottom:25px;color:#999;font-size:9px;font-weight:800;letter-spacing:.16em}
-    .paths{padding:100px max(22px,calc((100vw - 1120px)/2)) 110px;background:#101010}
-    .section-intro{max-width:650px;margin:0 auto 42px;text-align:center}
-    .section-kicker{margin:0 0 15px;color:var(--red)}
-    .section-intro h2,.closing h2{margin:0;font:900 clamp(38px,5.5vw,65px)/.98 'Barlow Condensed','Arial Narrow',sans-serif;letter-spacing:-.02em}
-    .section-intro>p:last-child{max-width:560px;margin:18px auto 0;color:#aaa;font-size:14px;line-height:1.8}
-    .path-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-    .path-card{position:relative;isolation:isolate;min-height:390px;padding:24px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;border:1px solid #424242;border-bottom:4px solid var(--red);background:linear-gradient(145deg,#222,#101010 78%);transition:transform .2s,border-color .2s}
-    .path-card:hover{transform:translateY(-5px);border-color:var(--red)}
-    .path-one{background:linear-gradient(145deg,#28352f,#111 78%)}
-    .path-two{background:linear-gradient(145deg,#302725,#111 78%)}
-    .path-three{background:radial-gradient(circle at 85% 12%,#651b20,#211415 40%,#101010 78%)}
-    .path-top{display:flex;justify-content:space-between;align-items:center;color:#aaa;font-size:10px;letter-spacing:.16em}
-    .symbol{display:grid;place-items:center;width:38px;height:38px;border:1px solid #ffffff55;border-radius:50%;color:var(--red);font-size:20px}
-    .heart-symbol{font-size:17px}
-    .path-bottom{position:relative;z-index:1}
-    .path-kicker{color:#d78c85;font-size:8px;margin:0 0 12px}
-    .path-card h3{margin:0 0 15px;font:900 clamp(32px,3.4vw,47px)/.91 'Barlow Condensed','Arial Narrow',sans-serif;letter-spacing:-.015em}
-    .path-description{max-width:330px;min-height:76px;margin:0;color:#c4c4c4;font-size:12px;line-height:1.7}
-    .path-cta{display:inline-flex;align-items:center;gap:18px;margin-top:22px;padding-top:13px;border-top:1px solid #ffffff55;color:#fff;font-size:8px;font-weight:850;letter-spacing:.12em}
-    .path-cta b{color:var(--red);font-size:15px}
-    .path-watermark{position:absolute;right:10px;top:42px;color:#ffffff08;font:900 170px/.8 'Barlow Condensed',sans-serif;pointer-events:none}
-    .closing{padding:88px 22px 105px;text-align:center;background:#080808;border-top:1px solid #292929}
-    .closing h2{font-size:clamp(42px,6vw,72px)}
-    .closing>p:not(.section-kicker){margin:18px 0 0;color:#bbb;font-size:14px}
-    .closing-link{display:inline-flex;gap:20px;align-items:center;margin-top:28px;padding:14px 18px;background:var(--red);color:#fff;font-size:9px;font-weight:850;letter-spacing:.12em}
-    .closing-link span{font-size:16px}
+    :global(html){scroll-behavior:smooth;scroll-padding-top:82px}
+    :global(body){background:#09090b!important;color:#f4f4f5!important}
+    :global(.global-topbar){background:rgba(9,9,11,.94)!important;border-color:#29292e!important}
+    :global(.global-brand){color:#f4f4f5!important}
+    :global(.global-top-caption){color:#a1a1aa!important}
+    :global(.global-menu-trigger){border-color:#555!important}
+    :global(.global-menu-trigger span){background:#f4f4f5!important}
+    :global(.global-bottom-nav){background:rgba(9,9,11,.97)!important;border-color:#34343a!important}
+    :global(.global-bottom-nav a){color:#a1a1aa!important}
+    :global(.global-bottom-nav a.active),:global(.global-bottom-nav a:hover),:global(.global-bottom-nav a.active>span){color:#f97316!important}
+    :global(.global-menu-sheet){background:linear-gradient(145deg,#202024,#09090b 85%)!important;color:#f4f4f5!important;border-color:#3f3f46!important}
+    :global(.global-menu-links a){background:#18181b!important;color:#f4f4f5!important;border-color:#3f3f46!important}
+    :global(.global-menu-links a[aria-current="page"]){border-color:#f97316!important}
+    .home-page{--accent:#f97316;--red:#ef4444;--ink:#f4f4f5;--muted:#a1a1aa;background:#09090b;color:var(--ink);overflow:hidden}
+    .home-hero{min-height:min(820px,calc(100svh - 68px));height:calc(100svh - 68px);max-height:900px;position:relative;display:flex;align-items:center;padding:76px max(24px,calc((100vw - 1120px)/2));isolation:isolate;background:#111113}
+    .home-hero-image{position:absolute;z-index:-2;inset:0;background:url('/-jovica-vratnica/images/jovica-uvod.jpg') center 40%/cover no-repeat;filter:grayscale(1) contrast(1.08);opacity:.62}
+    .home-hero-overlay{position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,#09090bf2 0%,#09090bcf 47%,#09090b45 100%),linear-gradient(0deg,#09090b 0%,transparent 30%)}
+    .home-hero-content{width:min(100%,850px);padding:35px 0}
+    .home-eyebrow,.home-section-kicker{font-size:9px;font-weight:850;letter-spacing:.2em}
+    .home-eyebrow{color:#e4e4e7;margin:0 0 25px}
+    .home-eyebrow span{display:inline-block;width:7px;height:7px;margin:0 10px 1px 0;background:var(--red);border-radius:50%}
+    .home-hero h1{margin:0;font:900 clamp(54px,8.4vw,108px)/.91 'Oswald','Arial Narrow',sans-serif;letter-spacing:-.035em;color:#fff}
+    .home-hero h1 em,.home-manifesto h2 em,.home-section-heading h2 em,.home-closing h2 em{font-style:normal;color:var(--red)}
+    .home-identity{max-width:690px;margin:27px 0 13px;color:#fff;font:700 clamp(17px,2vw,22px)/1.45 'DM Sans',sans-serif;letter-spacing:-.025em}
+    .home-intro{max-width:560px;margin:0;color:#c4c4cc;font-size:14px;line-height:1.8}
+    .home-primary-link{display:inline-flex;align-items:center;gap:23px;margin-top:30px;padding:14px 17px;border:1px solid #777;color:#fff;font-size:9px;font-weight:850;letter-spacing:.15em;transition:background .2s,border-color .2s}
+    .home-primary-link:hover{background:#f97316;border-color:#f97316;color:#09090b}
+    .home-primary-link span{color:var(--accent);font-size:17px}
+    .home-hero-index{position:absolute;left:max(24px,calc((100vw - 1120px)/2));bottom:23px;color:#a1a1aa;font-size:8px;font-weight:800;letter-spacing:.17em}
+    .home-vertical-note{position:absolute;right:25px;bottom:50%;writing-mode:vertical-rl;color:#ffffff77;font-size:8px;letter-spacing:.25em}
+    .home-manifesto{padding:100px max(24px,calc((100vw - 1080px)/2)) 75px;background:#121215;border-top:1px solid #29292e}
+    .home-section-kicker{color:var(--accent);margin:0 0 23px}
+    .home-manifesto-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:9vw;align-items:start}
+    .home-manifesto h2,.home-section-heading h2,.home-closing h2{margin:0;font:900 clamp(43px,6vw,72px)/.98 'Oswald','Arial Narrow',sans-serif;letter-spacing:-.025em}
+    .home-manifesto-copy p{margin:0 0 17px;color:#c4c4cc;font-size:14px;line-height:1.9}
+    .home-manifesto-copy p:first-child{color:#f4f4f5;font-size:16px;line-height:1.8}
+    .home-manifesto-signature{display:flex;align-items:center;gap:12px;margin-top:35px;color:#a1a1aa;font-size:8px;font-weight:800;letter-spacing:.18em}
+    .home-manifesto-signature span{width:32px;height:2px;background:var(--red)}
+    .home-chapters{padding:100px max(24px,calc((100vw - 1080px)/2)) 105px;background:#09090b}
+    .home-section-heading{display:flex;justify-content:space-between;align-items:end;gap:55px;margin-bottom:42px}
+    .home-section-heading h2{font-size:clamp(42px,5.6vw,66px)}
+    .home-section-heading>p{max-width:390px;margin:0 0 5px;color:#a1a1aa;font-size:13px;line-height:1.8}
+    .home-chapter-list{border-top:1px solid #34343a}
+    .home-chapter{display:grid;grid-template-columns:58px 1fr 30px;gap:18px;align-items:start;padding:27px 10px;border-bottom:1px solid #34343a;transition:background .2s,padding .2s}
+    .home-chapter:hover{background:#151519;padding-left:17px;padding-right:17px}
+    .home-chapter-number{padding-top:4px;color:var(--accent);font-size:10px;font-weight:800;letter-spacing:.12em}
+    .home-chapter-copy{display:flex;flex-direction:column;gap:7px}
+    .home-chapter-label{color:#a1a1aa;font-size:8px;font-weight:800;letter-spacing:.18em}
+    .home-chapter-copy strong{color:#f4f4f5;font:800 clamp(21px,3vw,30px)/1.1 'Oswald','Arial Narrow',sans-serif;letter-spacing:.01em}
+    .home-chapter-copy small{max-width:680px;color:#a1a1aa;font-size:12px;line-height:1.7}
+    .home-chapter-arrow{color:var(--red);font-size:21px}
+    .home-chapter-featured{background:linear-gradient(90deg,#241313,#111114 75%);border-bottom-color:#6b2929}
+    .home-chapter-featured .home-chapter-number,.home-chapter-featured .home-chapter-arrow{color:var(--red)}
+    .home-chapter-note{margin:20px 0 0;color:#71717a;font-size:10px;line-height:1.7}
+    .home-closing{padding:95px 22px 110px;text-align:center;background:radial-gradient(ellipse at 50% 0%,#321517 0%,#111114 58%,#09090b 100%);border-top:1px solid #34343a}
+    .home-closing h2{font-size:clamp(44px,6.5vw,76px)}
+    .home-closing>p:not(.home-section-kicker){max-width:510px;margin:20px auto 0;color:#c4c4cc;font-size:13px;line-height:1.8}
+    .home-closing>a{display:inline-flex;align-items:center;gap:22px;margin-top:28px;padding:15px 18px;background:var(--red);color:#fff;font-size:9px;font-weight:850;letter-spacing:.13em}
+    .home-closing>a span{font-size:17px}
     @media(max-width:760px){
-      .hero{height:calc(88svh - 68px);min-height:610px;max-height:760px;align-items:flex-end;padding:40px 23px 95px}
-      .hero-photo{background-position:58% center;opacity:.52}
-      .hero-shade{background:linear-gradient(0deg,#090909 0%,#090909e8 24%,#09090966 72%,#09090930 100%)}
-      .hero-content{padding:0}
-      .eyebrow{font-size:8px;margin-bottom:18px;letter-spacing:.15em}
-      .hero h1{font-size:clamp(49px,13vw,78px)}
-      .hero-line{font-size:15px;margin-top:20px}
-      .hero-signature{font-size:10px}
-      .hero-link{margin-top:25px}
-      .hero-index{left:23px;bottom:20px;font-size:7px}
-      .paths{padding:65px 16px 70px}
-      .section-intro{margin-bottom:28px;padding:0 7px}
-      .section-kicker{font-size:8px}
-      .section-intro h2{font-size:43px}
-      .section-intro>p:last-child{font-size:12px;line-height:1.65}
-      .path-grid{grid-template-columns:1fr;gap:11px}
-      .path-card{min-height:275px;padding:20px}
-      .path-card h3{font-size:39px}
-      .path-description{min-height:0;max-width:290px;font-size:12px}
-      .path-cta{margin-top:17px}
-      .path-watermark{font-size:140px;top:25px}
-      .closing{padding:65px 20px 90px}
-      .closing h2{font-size:48px}
-      .closing>p:not(.section-kicker){font-size:12px}
+      :global(html){scroll-padding-top:68px}
+      .home-hero{height:auto;min-height:calc(100svh - 68px);max-height:none;align-items:flex-end;padding:70px 23px 86px}
+      .home-hero-image{background-position:58% center;opacity:.52}
+      .home-hero-overlay{background:linear-gradient(0deg,#09090b 0%,#09090beF 22%,#09090b85 67%,#09090b35 100%)}
+      .home-hero-content{padding:0}
+      .home-eyebrow{font-size:8px;letter-spacing:.15em;margin-bottom:18px}
+      .home-hero h1{font-size:clamp(48px,12.5vw,72px);line-height:.94}
+      .home-identity{font-size:16px;line-height:1.45;margin-top:21px}
+      .home-intro{font-size:12px;line-height:1.7}
+      .home-primary-link{margin-top:23px}
+      .home-hero-index{left:23px;bottom:20px;font-size:7px}
+      .home-vertical-note{display:none}
+      .home-manifesto{padding:68px 23px 55px}
+      .home-manifesto-grid{grid-template-columns:1fr;gap:24px}
+      .home-manifesto h2{font-size:48px}
+      .home-manifesto-copy p,.home-manifesto-copy p:first-child{font-size:13px;line-height:1.8}
+      .home-manifesto-signature{font-size:7px;letter-spacing:.12em}
+      .home-chapters{padding:68px 17px 75px}
+      .home-section-heading{display:block;margin-bottom:27px}
+      .home-section-heading h2{font-size:46px}
+      .home-section-heading>p{margin-top:17px;font-size:12px}
+      .home-chapter{grid-template-columns:30px 1fr 19px;gap:10px;padding:22px 3px}
+      .home-chapter:hover{padding-left:3px;padding-right:3px}
+      .home-chapter-label{font-size:7px;letter-spacing:.13em}
+      .home-chapter-copy strong{font-size:23px}
+      .home-chapter-copy small{font-size:11px;line-height:1.6}
+      .home-chapter-arrow{font-size:18px}
+      .home-chapter-note{font-size:9px}
+      .home-closing{padding:68px 20px 92px}
+      .home-closing h2{font-size:clamp(39px,10.5vw,56px)}
+      .home-closing>p:not(.home-section-kicker){font-size:12px}
     }
-    @media(min-width:761px) and (max-width:980px){.path-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-    @media(prefers-reduced-motion:reduce){:global(html){scroll-behavior:auto}.path-card{transition:none}}
+    @media(max-width:380px){
+      .home-hero{padding-left:19px;padding-right:19px}
+      .home-hero h1{font-size:clamp(45px,12vw,58px)}
+      .home-identity{font-size:15px}
+      .home-chapters{padding-left:13px;padding-right:13px}
+      .home-chapter{grid-template-columns:25px 1fr 16px;gap:8px}
+    }
+    @media(prefers-reduced-motion:reduce){
+      :global(html){scroll-behavior:auto}
+      .home-chapter{transition:none}
+    }
   </style>
 </BaseLayout>
