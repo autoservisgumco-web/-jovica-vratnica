@@ -1,0 +1,371 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const chapters = [
+  {
+    number: '02',
+    title: 'Растао сам распет између два ауторитета',
+    label: 'ОДРАСТАЊЕ',
+    text: 'Отац ме је учио послушности, дисциплини и прихватању ствари, док ме је други водио ка слободи, преиспитивању и одговорности. Управо тај судар у мени запалио је искру преиспитивања која ништа није остављала нетакнутим.'
+  },
+  {
+    number: '03',
+    title: 'Деведесете: Судар моје и њихове нормалности',
+    label: 'ПРЕИСПИТИВАЊЕ',
+    text: 'Деведесете су донеле ратове, санкције и неизвесност. За њих је нормално било ћутати, прихватати неправду и трпети, док су себично градили свој мали свет у апатији. За мене, то је био пораз људскости. Схватио сам да те наметнуте норме нису нормалне, нити су за мене. Одбио сам да прихватим тај лажни поредак и одлучио да постанем неконформиста.'
+  },
+  {
+    number: '04',
+    title: 'Од уличних протеста до дигиталног простора',
+    label: 'УЛИЦА И ИНТЕРНЕТ',
+    text: 'Током деведесетих изашао сам на улице, протестовао, борио се за Косово и Метохију, али схватио да је најтежи противник апатија и равнодушност људи. Интернет ми је касније отворио нови простор за комуникацију, деловање и повезивање, усмеравајући ме ка озбиљнијем интересовању за дигиталну комуникацију и маркетинг.'
+  },
+  {
+    number: '05',
+    title: 'Суочавање са стварношћу у Великој Плани',
+    label: 'ВЕЛИКА ПЛАНА',
+    text: 'Преласком у околину Велике Плане, проблеми више нису били само теме из медија, већ део моје свакодневице. Схватио сам да се многе ствари могу променити ако грађани престану да ћуте, па сам покренуо иницијативе попут „Одговорне Плане“ да се суочимо са комуналним и институционалним проблемима.'
+  },
+  {
+    number: '06',
+    title: 'Стварање кроз Јуначко срце',
+    label: 'СТВАРАЊЕ',
+    text: 'Из потребе да спојим знање, вредности и жељу за променама, настало је „Јуначко срце“ – маркетиншка агенција заснована на идеји да маркетинг треба да буди, а не да продаје.'
+  },
+  {
+    number: '07',
+    title: 'Моје одустајање, па пишем, делујем и повезујем',
+    label: 'ПИШЕМ · ДЕЛУЈЕМ · ПОВЕЗУЈЕМ',
+    text: 'Када говорим о одустајању, не мислим на предају пред неправдом – за мене не постоји реч „тешко“. Моје одустајање се огледа у потпуном одрекнутку од лажних друштвених образаца, одрицању од потребе да се уклопим у систем који уништава достојанство и одбацивању лажне сигурности коју нуди апсолутна тишина. Одбио сам да играм по њиховим правилима, и то је моје коначно одустајање од њиховог света.',
+    ending: 'А када се тај стара поредак сруши у мени, почиње грађење новог.',
+    actions: [
+      { title: 'ПИШЕМ.', text: 'О томе шта гледам, шта ме боли и шта мислим.' },
+      { title: 'ДЕЛУЈЕМ.', text: 'Кроз акције, кроз „Јуначко срце“ и „Одговорну Плану“, не чекајући да други ураде уместо мене.' },
+      { title: 'ПОВЕЗУЈЕМ.', text: 'Спајам људе који не пристају на мрак и апатију.' }
+    ]
+  }
+];
+---
+<BaseLayout title="О мени: Живот као отпор — Јовица Вратница" description="Лична прича Јовице Вратнице: Живот као отпор.">
+  <main class="about-story">
+    <section class="about-intro" aria-labelledby="about-title">
+      <p class="about-eyebrow">О МЕНИ <span>·</span> ЛИЧНА ПРИЧА</p>
+      <p class="about-overline">МОЈ ЖИВОТНИ ПУТ</p>
+      <h1 id="about-title">ЖИВОТ КАО <em>ОТПОР.</em></h1>
+      <h2>Рођен у систему, али му нисам припадао.</h2>
+      <p class="about-lead">Рођен сам у Београду 1981. године, у граду који је био препун снажне енергије, али истовремено притиснут теретом политичких, социјалних и моралних контрадикција.</p>
+      <p class="about-intro-extra">У такав свет сам рођен, али њему нисам припадао – тај калуп је био превише теретан за мој дух.</p>
+      <a class="about-next" href="#about-photo">НАСТАВИ ДАЉЕ <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <figure class="about-photo" id="about-photo">
+      <img src="https://images.unsplash.com/photo-1508739773434-c26b3d09e071?q=90&w=1800&auto=format&fit=crop" alt="Атмосферски призор који прати причу о животу и отпору" fetchpriority="high" />
+      <figcaption>БЕОГРАД · 1981. · ПОЧЕТАК МОГ ПУТА</figcaption>
+    </figure>
+
+    <section class="about-chapters" aria-labelledby="chapters-title">
+      <div class="about-section-head">
+        <p class="about-eyebrow">МОЈ ЖИВОТНИ ПУТ <span>·</span> 02—07</p>
+        <h2 id="chapters-title">ШЕСТ ПОГЛАВЉА.<br /><em>ЈЕДАН ПУТ.</em></h2>
+        <p>Изабери поглавље и отвори га овде. Не напушташ страницу.</p>
+      </div>
+
+      <div class="chapter-grid">
+        {chapters.map((chapter) => (
+          <details class="chapter-card">
+            <summary>
+              <span class="chapter-number">{chapter.number}</span>
+              <span class="chapter-label">{chapter.label}</span>
+              <strong>{chapter.title}</strong>
+              <span class="chapter-open" aria-hidden="true">+</span>
+            </summary>
+            <div class="chapter-panel">
+              <p>{chapter.text}</p>
+              {chapter.ending && <p class="chapter-ending">{chapter.ending}</p>}
+              {chapter.actions && (
+                <div class="chapter-actions">
+                  {chapter.actions.map((action) => (
+                    <div>
+                      <h3>{action.title}</h3>
+                      <p>{action.text}</p>
+                    </div>
+                  ))}
+                </div>
+              )}
+            </div>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    <section class="about-finale">
+      <p class="about-eyebrow">МОЈ СТАВ · МОЈ ИЗБОР</p>
+      <h2>ПИШЕМ.<br /><em>ДЕЛУЈЕМ.</em><br />ПОВЕЗУЈЕМ.</h2>
+      <p class="about-final-line">Ја сам ту за оне који се усуде.</p>
+      <a class="about-contact" href="../saradnja/">ХАЈДЕ ДА РАЗГОВАРАМО <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+</BaseLayout>
+
+<style>
+  .about-story {
+    --about-bg: #101114;
+    --about-panel: #1b1c21;
+    --about-text: #f3f1ed;
+    --about-muted: #aaa9a5;
+    --about-red: #e4474e;
+    min-height: 100vh;
+    padding-bottom: 36px;
+    color: var(--about-text);
+    background: var(--about-bg);
+    font-family: Manrope, sans-serif;
+  }
+  .about-intro {
+    width: min(100% - 44px, 760px);
+    margin: 0 auto;
+    padding: 45px 0 32px;
+  }
+  .about-eyebrow, .about-overline {
+    margin: 0 0 17px;
+    color: var(--about-red);
+    font-size: 9px;
+    font-weight: 850;
+    letter-spacing: .18em;
+  }
+  .about-eyebrow span { padding: 0 5px; color: #777; }
+  .about-overline { margin-top: 35px; color: #8e8c89; }
+  .about-intro h1 {
+    margin: 0 0 17px;
+    color: var(--about-text);
+    font-size: clamp(43px, 8vw, 78px);
+    font-weight: 900;
+    line-height: .98;
+    letter-spacing: -.075em;
+  }
+  .about-intro h1 em, .about-section-head h2 em, .about-finale h2 em {
+    color: var(--about-red);
+    font-style: normal;
+  }
+  .about-intro h2 {
+    max-width: 650px;
+    margin: 0 0 18px;
+    color: #fff;
+    font-size: clamp(21px, 4vw, 31px);
+    line-height: 1.2;
+    letter-spacing: -.045em;
+  }
+  .about-lead, .about-intro-extra {
+    max-width: 680px;
+    margin: 0;
+    color: #d0ceca;
+    font-size: 14px;
+    line-height: 1.75;
+  }
+  .about-intro-extra { margin-top: 9px; color: #aaa9a5; }
+  .about-next {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 24px;
+    color: #d7d4d0;
+    font-size: 9px;
+    font-weight: 850;
+    letter-spacing: .15em;
+  }
+  .about-next span { color: var(--about-red); font-size: 18px; }
+  .about-photo {
+    position: relative;
+    width: min(100% - 44px, 980px);
+    height: clamp(190px, 46vw, 440px);
+    margin: 0 auto;
+    overflow: hidden;
+    background: #24252a;
+  }
+  .about-photo img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center 48%;
+    filter: grayscale(100%) contrast(1.08) brightness(.7);
+  }
+  .about-photo::after {
+    content: '';
+    position: absolute;
+    inset: 45% 0 0;
+    background: linear-gradient(transparent, #09090bd9);
+    pointer-events: none;
+  }
+  .about-photo figcaption {
+    position: absolute;
+    z-index: 1;
+    left: 17px;
+    bottom: 14px;
+    color: #f2efeb;
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: .16em;
+  }
+  .about-chapters {
+    width: min(100% - 44px, 980px);
+    margin: 0 auto;
+    padding: 54px 0 45px;
+  }
+  .about-section-head { margin-bottom: 23px; }
+  .about-section-head h2 {
+    margin: 0;
+    color: #f3f1ed;
+    font-size: clamp(31px, 6vw, 52px);
+    font-weight: 900;
+    line-height: 1.02;
+    letter-spacing: -.065em;
+  }
+  .about-section-head > p:last-child {
+    margin: 12px 0 0;
+    color: var(--about-muted);
+    font-size: 12px;
+    line-height: 1.6;
+  }
+  .chapter-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    align-items: start;
+  }
+  .chapter-card {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #ffffff20;
+    border-radius: 5px;
+    background: linear-gradient(145deg, #202127, #17181d);
+  }
+  .chapter-card[open] {
+    grid-column: 1 / -1;
+    border-color: #a83d45;
+    background: #1c1d22;
+  }
+  .chapter-card summary {
+    min-height: 133px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 9px;
+    padding: 14px 13px;
+    cursor: pointer;
+    list-style: none;
+  }
+  .chapter-card summary::-webkit-details-marker { display: none; }
+  .chapter-number {
+    color: var(--about-red);
+    font-size: 20px;
+    font-weight: 900;
+    line-height: 1;
+  }
+  .chapter-label {
+    color: #929197;
+    font-size: 7px;
+    font-weight: 850;
+    letter-spacing: .13em;
+  }
+  .chapter-card summary strong {
+    max-width: 95%;
+    color: #f2f0ec;
+    font-size: 13px;
+    font-weight: 750;
+    line-height: 1.3;
+    letter-spacing: -.025em;
+  }
+  .chapter-open {
+    position: absolute;
+    top: 12px;
+    right: 13px;
+    color: var(--about-red);
+    font-size: 20px;
+    line-height: 1;
+    transition: transform .2s ease;
+  }
+  .chapter-card[open] .chapter-open { transform: rotate(45deg); }
+  .chapter-panel {
+    padding: 17px 15px 19px;
+    border-top: 1px solid #ffffff20;
+    color: #d3d1ce;
+    font-size: 14px;
+    line-height: 1.8;
+  }
+  .chapter-panel > p { margin: 0 0 15px; }
+  .chapter-panel > p:last-child { margin-bottom: 0; }
+  .chapter-ending { color: #fff; font-weight: 750; }
+  .chapter-actions {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 18px;
+  }
+  .chapter-actions > div {
+    padding: 12px;
+    border-left: 2px solid var(--about-red);
+    background: #25262c;
+  }
+  .chapter-actions h3 {
+    margin: 0 0 7px;
+    color: var(--about-red);
+    font-size: 13px;
+    letter-spacing: .04em;
+  }
+  .chapter-actions p { margin: 0; color: #d0ceca; font-size: 11px; line-height: 1.6; }
+  .about-finale {
+    width: min(100% - 44px, 980px);
+    margin: 0 auto;
+    padding: 30px 22px 34px;
+    border-top: 1px solid #ffffff20;
+    background: radial-gradient(ellipse at 85% 80%, #e4474e18, transparent 50%);
+  }
+  .about-finale h2 {
+    margin: 0;
+    color: #f3f1ed;
+    font-size: clamp(38px, 8vw, 68px);
+    font-weight: 900;
+    line-height: .98;
+    letter-spacing: -.07em;
+  }
+  .about-final-line {
+    margin: 20px 0;
+    color: #fff;
+    font-size: clamp(19px, 4vw, 27px);
+    font-weight: 750;
+    letter-spacing: -.035em;
+  }
+  .about-contact {
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+    padding: 13px 16px;
+    border: 1px solid var(--about-red);
+    color: #fff;
+    font-size: 9px;
+    font-weight: 850;
+    letter-spacing: .13em;
+  }
+  .about-contact span { color: var(--about-red); font-size: 16px; }
+  @media (min-width: 761px) {
+    .about-intro { padding-top: 65px; }
+    .about-lead, .about-intro-extra { font-size: 16px; }
+    .chapter-card summary { min-height: 150px; padding: 18px; }
+    .chapter-card summary strong { font-size: 16px; }
+    .chapter-panel { padding: 22px; font-size: 15px; }
+  }
+  @media (max-width: 390px) {
+    .about-intro, .about-photo, .about-chapters, .about-finale { width: calc(100% - 32px); }
+    .about-intro { padding-top: 32px; }
+    .chapter-grid { gap: 8px; }
+    .chapter-card summary { min-height: 126px; padding: 12px 10px; }
+    .chapter-card summary strong { font-size: 12px; }
+    .chapter-label { font-size: 6px; }
+    .chapter-actions { grid-template-columns: 1fr; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .chapter-open { transition: none; }
+  }
+</style>
