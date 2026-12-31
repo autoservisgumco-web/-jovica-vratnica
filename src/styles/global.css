@@ -995,3 +995,107 @@ a{color:inherit}
   html{scroll-behavior:auto!important}
   *,*:before,*:after{scroll-behavior:auto!important;transition-duration:.01ms!important}
 }
+
+
+/* =========================================================
+   FINAL UNIFIED THEME — all remaining page families
+   ========================================================= */
+.life-page,.chapter-page,.inner-content,.inner-hero,.inner-quote,
+.story-content,.story-index,.story-section,.chapter-nav,
+.activism-page,.fight-page,.story-hub{
+  --red:var(--site-accent)!important;
+  --accent:var(--site-accent)!important;
+  --muted:var(--site-muted)!important;
+  --line:var(--site-line)!important;
+}
+.life-page,.chapter-page,.story-content,.story-section,
+.inner-content,.activism-page,.fight-page{
+  background:var(--site-bg)!important;
+  color:var(--site-text)!important;
+}
+.life-hero,.inner-hero{
+  background:radial-gradient(ellipse at 78% 25%,#1B252F 0%,#111013 68%)!important;
+  color:var(--site-text)!important;
+}
+.chapter-nav{
+  background:rgba(17,16,19,.96)!important;
+  color:var(--site-text)!important;
+  border-color:var(--site-line)!important;
+}
+.chapter-nav a,.chapter-page a{color:var(--site-text)!important}
+.story-index{
+  background:var(--site-panel)!important;
+  color:var(--site-text)!important;
+  border-color:var(--site-line)!important;
+}
+.story-index a,.chapter,.story-section{
+  color:var(--site-text)!important;
+  border-color:var(--site-line)!important;
+}
+.story-index a span,.story-index a b,.section-number,
+.kicker,.section-kicker,.inner-hero .eyebrow span,
+.chapter-page h1 em,.story-section h2 em,
+.inner-content h2 em,.inner-quote em{
+  color:var(--site-accent)!important;
+}
+.life-hero h1 em,.inner-hero h1 em{color:var(--site-accent)!important}
+.life-hero .hero-lead,.chapter-page .lead,
+.chapter-page>p:not(.kicker),.story-section p,
+.inner-content p,.inner-hero .hero-copy{
+  color:var(--site-muted-strong)!important;
+}
+.chapter-page blockquote,.story-quote,.inner-quote{
+  background:var(--site-panel)!important;
+  color:var(--site-text)!important;
+  border-left-color:var(--site-accent)!important;
+}
+.feature-link,.chapter-page .feature-link{
+  background:var(--site-panel)!important;
+  color:var(--site-text)!important;
+  border:1px solid var(--site-line)!important;
+}
+.feature-link span,.feature-link strong,.chapter-page .next,
+.inner-back{color:var(--site-accent)!important}
+.chapter-page .next,.inner-back{border-color:var(--site-line)!important}
+.inner-content,.inner-quote{color:var(--site-text)!important}
+.inner-content h2,.inner-content h3{color:var(--site-text)!important}
+.inner-content .lead{color:var(--site-text)!important}
+.inner-quote{border-color:var(--site-line)!important}
+.activism-page{
+  --red:var(--site-accent)!important;
+  background:var(--site-bg)!important;
+  color:var(--site-text)!important;
+}
+.activism-hero,.activism-section,.activism-timeline,
+.activism-page section{color:var(--site-text)}
+.activism-hero{
+  background:radial-gradient(ellipse at 78% 32%,#1B252F 0%,#171619 35%,#111013 75%)!important;
+}
+.activism-page h1 em,.activism-page h2 em,
+.activism-page .section-kicker,.activism-page .item-label,
+.activism-page a:hover{color:var(--site-accent)!important}
+.activism-page .activism-hero:after{border-color:#F8F81230!important}
+.fight-page{
+  --fight-bg:var(--site-bg)!important;
+  --fight-text:var(--site-text)!important;
+  --fight-muted:var(--site-muted)!important;
+  --fight-red:var(--site-accent)!important;
+  background:var(--site-bg)!important;
+  color:var(--site-text)!important;
+}
+.story-hub{
+  --hub-bg:var(--site-bg)!important;
+  --hub-panel:var(--site-panel)!important;
+  --hub-text:var(--site-text)!important;
+  --hub-muted:var(--site-muted)!important;
+  --hub-red:var(--site-accent)!important;
+  background:var(--site-bg)!important;
+  color:var(--site-text)!important;
+}
+.life-page .hero-meta,.chapter-page .feature-link,
+.inner-content .inner-back{border-color:var(--site-line)!important}
+.agency-page{--ag-accent:var(--site-accent)!important;--ag-bg:var(--site-bg)!important;--ag-panel:var(--site-panel)!important}
+@media(max-width:760px){
+  .chapter-nav{padding-left:var(--site-gutter)!important;padding-right:var(--site-gutter)!important}
+  .story-index{padding-left:var(--site-gutter)!important;padding-right:var(--site-gutter)!important}
+}
