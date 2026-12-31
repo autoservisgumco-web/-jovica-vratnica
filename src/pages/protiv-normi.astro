@@ -1,194 +1,115 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-
-const sections = [
-  {
-    number: '01',
-    label: 'ЛИЧНИ ПОЧЕТАК',
-    title: 'ГЛАС КОЈИ <em>НЕ ПРИСТАЈЕ.</em>',
-    paragraphs: [
-      'Мој бунт започео је у најизазовнијим временима, у деведесетим годинама, када су политичка нестабилност и ауторитарни режими били најприсутнији. И до данас, та искра бунта није изгорела. Напротив, пламен је само постао снажнији.',
-      'Друштво у којем сам одрастао било је дубоко укорењено у нормама које су се често чиниле неприкосновеним, а ипак су биле извор многих проблема. То је било друштво у којем су материјални успех и површне вредности имали примат над људскошћу и истинским личним развојем. Сви око мене су били учени да буду послушни. Деца у школи, другови на улици, сви су следили оно што су им родитељи или учитељи говорили. Као да су им животне стазе већ биле исцртане – „слушај и све ће бити у реду“. Али ја нисам.'
-    ],
-    quote: 'Док је већина ћутала, ја сам се питао.',
-    chapter: 'ПОЧЕТАК'
-  },
-  {
-    number: '02',
-    label: 'ШТА САМ ОДБИЈАО',
-    title: 'НИСАМ ПРИХВАТАО <em>ГОТОВЕ ОДГОВОРЕ.</em>',
-    paragraphs: [
-      'Слепа послушност која гуши индивидуалност. Материјализам који је заменио душу вредношћу новчаника. Прича „тако мора“, „немој да се истичеш“, „ћути и ради“.',
-      'Током тих година, свест о друштвеним и системским неправдама коју сам носио у себи, на неки начин, постала је мој начин живота.'
-    ],
-    quote: 'Нисам желео да прихватим правила само зато што постоје.',
-    chapter: 'ПРЕИСПИТИВАЊЕ'
-  },
-  {
-    number: '03',
-    label: 'ОД ПИТАЊА ДО ДЕЛОВАЊА',
-    title: 'НИСАМ СЕ БОРИО САМО <em>НА УЛИЦИ.</em>',
-    paragraphs: [
-      'Током тог пута, имао сам разне акције и ангажовања од 1996. до данас. У том периоду било је разних облика отпора. Нису то били само политички сукоби, нити само дешавања на улицама.',
-      'Деловао сам и на интернет форумима, кроз ширење информација и мобилизацију људи. Борио сам се кроз протесте, кроз акције, кроз подизање свести.',
-      'Постојао је јасан осећај да не можемо само да променимо спољашње структуре без да променимо себе – без да променимо саму свест људи. Почео сам дубље да разматрам шта је оно што нас све кочи и који су механизми због којих смо као друштво спремни да прихватимо толико неправде. Свим тим акцијама стекао сам разумевање да сам, у ствари, био више активиста свести него било чега другог.'
-    ],
-    chapter: 'ДЕЛОВАЊЕ'
-  },
-  {
-    number: '04',
-    label: 'ЦЕНА АУТЕНТИЧНОСТИ',
-    title: 'НИЈЕ МЕ ЗАУСТАВИЛО. <em>УЧИНИЛО МЕ ЈЕ ЈАЧИМ.</em>',
-    paragraphs: [
-      'И баш те критике, тај отпор, нису ме зауставили. Штавише, подстакли су ме да будем јачи.',
-      'Било је ту и изолације, било је губитака – пријатељи који су нестали као да никада нису ни постојали, послови који су се распали као куће од карата. Било је и страхова – од физичке опасности, од губитка свега што сам стварао.',
-      'Али шта је то на крају све? Цена коју плаћаш да будеш свој, да не дозволиш да те газе, да не дозволиш да те убију изнутра, да те изједу бездушна правила. Није лако бити оно што јеси. Није лако раскинути са лаким и лажним, али сам изабрао да не будем ништа мање од онога што сам наумио.',
-      'Због свега тога, рекао сам: довољно. Борићу се за оно у шта верујем, против свих који покушавају да ми ускрате право на истину, против свих који желе да ми угурају у уста лаж. Против ауторитета који нас манипулишу и норми које не значе ништа осим да нас задрже на месту. Мој пут није био лак, али без тог бунта, без тог захтева за слободом, не бих био ни човек какав сам постао.'
-    ],
-    quote: 'Није лако бити оно што јеси. Али не желим да будем ништа мање од тога.',
-    chapter: 'ИСТРАЈНОСТ'
-  },
-  {
-    number: '05',
-    label: 'ПРОМЕНИМО ПРИЧУ',
-    title: 'ДОСТА <em>ЛАЖНИХ ВРЕДНОСТИ.</em>',
-    paragraphs: [
-      'Људи се не рађају као послушне овце које само климају главом на све што им се каже. Такви постају јер их тако уче.',
-      'Од првог дана нас дресирају: „Ћути, слушај, не постављај питања. Буди добар, не таласај, не доводи у питање правила.“',
-      'Данас нам сервирају причу која нас гуши. Али шта ако бисмо променили ту причу?'
-    ],
-    quote: 'ИМАЈ. РАДИ. СТИЧИ. ПОБЕДИ.',
-    chapter: 'ВРЕДНОСТИ'
-  },
-  {
-    number: '06',
-    label: 'ПОЈЕДИНАЦ И ДРУШТВО',
-    title: 'СНАЖНО ДРУШТВО <em>ПОЧИЊЕ ОД ПОЈЕДИНЦА.</em>',
-    paragraphs: [
-      'Ако желимо да изградимо снажно друштво, морамо почети од појединца – али како када се све што нас окружује труди да нас угуши, да нас укалупи?',
-      'Да ли је уопште могуће да у оваквом систему млад човек израсте у слободног појединца, спремног да преузме одговорност за своје мисли и поступке? Или смо осуђени на генерације које ће се беспоговорно повиновати?',
-      'Ово су питања која морамо поставити гласно. Нећемо ћутати о стварима које не функционишу – породица, васпитање, образовање, све су то теме које треба да разоткријемо. Јер без снажног појединца нема снажног друштва. Време је да се ствари мењају – почињемо овде.'
-    ],
-    chapter: 'ОДГОВОРНОСТ'
-  },
-  {
-    number: '07',
-    label: 'ВРЕДНОСТИ КОЈЕ БРАНИМ',
-    title: 'НЕ ПРИХВАТАМ ДА <em>ЛАЖ ПОСТАНЕ МЕРА.</em>',
-    paragraphs: [
-      'У свету у којем живимо, многи су несвесно прихватили принципе и идеје које се представљају као успех и срећа, а у стварности нас гурају дубље у празнину. Управо због тих усвојених вредности постајемо несрећнији и отуђенији, често ни не слутећи да смо сами себи највећи проблем.',
-      'Лажни стандарди лепоте диктирају ко смо и како треба да изгледамо, уместо да прихватимо разноликост и лепоту која долази изнутра. Систем који не слуша људе види нас само као потрошаче, а не као индивидуе са стварним потребама и правима.',
-      'Притисак да будемо исти, да се уклопимо у облик који не одговара нашем истинском ја, само да бисмо били прихваћени. Медији који манипулишу нашом свешћу, продају нам лажне идеале и подстичу нас да пратимо трендове уместо да размишљамо својом главом.',
-      'Пасивност се представља као врлина. Послушност као начин опстанка. Прилагођавање као успех. Одговорност као терет. Боље је препустити одлуке другима – они знају боље.'
-    ],
-    quote: 'Не желим да престанем да мислим својом главом.',
-    chapter: 'СЛОБОДА'
-  },
-  {
-    number: '08',
-    label: 'ОД ИДЕЈЕ ДО ПРОМЕНЕ',
-    title: 'НЕ ЖЕЛИМ САМО ДА ГОВОРИМ. <em>ЖЕЛИМ ДА ПОКРЕНЕМ.</em>',
-    paragraphs: [
-      'Желим да мотивишем људе да предузму кораке ка позитивним променама у својој заједници. Свака интеракција има потенцијал да покрене позитиван ланац реакција. Уместо фокусирања на негативне аспекте, активно стварам позитивне приче.',
-      'Свестан сам снаге у заједништву. Сарадња са брендовима, организацијама и појединцима који деле исту визију чини мој утицај још снажнијим. Кроз ова партнерства желим да градим мостове ка позитивним променама и инспиришем друге да се прикључе.',
-      'Подржаћемо оне који послују по етичким начелима и удружити се са компанијама које негују праве вредности. Али ћемо указати и на манипулације и злоупотребе друштва ради личне користи. Наш глас треба да направи разлику између оних који подржавају друштво и оних који га експлоатишу.'
-    ],
-    chapter: 'ДЕЛА'
-  },
-  {
-    number: '09',
-    label: 'МОЈ СТАВ. МОЈА ОДГОВОРНОСТ.',
-    title: 'БУНТ НИЈЕ ЦИЉ. <em>ПРОМЕНА ЈЕСТЕ.</em>',
-    paragraphs: [
-      'Не желим да се побуним само да бих био другачији. Желим да преиспитујем оно што нас спутава, да говорим када мислим да нешто није исправно и да својим деловањем допринесем свету у коме има више слободе, разумевања и одговорности.'
-    ],
-    quote: 'СРЦЕМ СЕ ВОДИМ. НОРМЕ НЕ СЛЕДИМ.',
-    finalLine: 'МОЈА БОРБА СЕ НАСТАВЉА.',
-    chapter: 'НАСТАВЉАМ'
-  }
-];
 ---
 
-<BaseLayout
-  title="Против норми — борба за слободу духа | Јовица Вратница"
-  description="Лична прича о преиспитивању наметнутих норми, слободи духа и друштвеном деловању."
->
-  <main class="fight-page">
-    <div class="fight-progress" aria-hidden="true"><span id="fight-progress-bar"></span></div>
-    {sections.map((section, index) => (
-      <section class:list={['fight-screen', { 'fight-screen-cover': index === 0, 'fight-screen-ending': index === sections.length - 1 }]} aria-labelledby={'fight-title-' + section.number}>
-        {index === 0 && <img class="fight-hero-image" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?q=90&w=1800&auto=format&fit=crop" alt="Планински врхови под ноћним небом" fetchpriority="high" />}
-        {index === 0 && <div class="fight-hero-shade" aria-hidden="true"></div>}
-        <div class="fight-content">
-          <p class="fight-eyebrow"><span></span>{section.label}</p>
-          {index === 0 ? <h1 id={'fight-title-' + section.number} set:html={section.title}></h1> : <h2 id={'fight-title-' + section.number} set:html={section.title}></h2>}
-          {section.paragraphs.map((paragraph) => <p class="fight-paragraph">{paragraph}</p>)}
-          {section.quote && <blockquote>{section.quote}</blockquote>}
-          {section.finalLine && <p class="fight-final-line">{section.finalLine}</p>}
-          {index === 0 && <span class="fight-scroll-cue">СКРОЛУЈ ДАЉЕ <b>↓</b></span>}
-        </div>
-        <span class="fight-chapter">{section.number} <i>/</i> {section.chapter}</span>
-      </section>
-    ))}
+<BaseLayout title="Против норми — борба за слободу духа | Јовица Вратница" description="Лична прича о бунту, слободи духа, преиспитивању наметнутих вредности и друштвеном деловању.">
+  <main class="norm-page">
+    <section class="norm-hero">
+      <div class="norm-hero-copy">
+        <span class="eyebrow">ЛИЧНИ СТАВ · СЛОБОДА · ОДГОВОРНОСТ</span>
+        <h1>ПРОТИВ<br/>НОРМИ.<br/><span>ЗА СЛОБОДУ<br/>ДУХА.</span></h1>
+        <p>Моја борба није само физичка или политичка; она је дубоко емоционална и психолошка, јер захтева промену срца и умова. На крају, она није само против система, већ и за ослобађање људи од страхова који их држе заробљене.</p>
+        <a class="norm-link" href="#pocetak">УПОЗНАЈ МОЈУ ПРИЧУ <b>↘</b></a>
+      </div>
+      <div class="norm-hero-art" aria-hidden="true">
+        <div class="art-ring"></div><div class="art-line"></div>
+        <span class="art-word">НЕ<br/>ПРИСТАЈЕМ.</span>
+        <span class="art-index">01 — 09 / МОЈ ПУТ</span>
+      </div>
+    </section>
+
+    <section class="norm-pillars">
+      <article><span class="pillar-no">01</span><div class="pillar-icon">✳</div><h2>ПОСТАВЉАМ ПИТАЊА</h2><p>Рушим лажне норме које намеће друштво и градим нове идеале, где није све на продају, где је људскост изнад свега.</p></article>
+      <article><span class="pillar-no">02</span><div class="pillar-icon">↗</div><h2>РАЗБИЈАМО ОСЕЋАЈ БЕСПОМОЋНОСТИ</h2><p>Промена почиње онда када престанемо да верујемо да смо немоћни и када одлучимо да нешто предузмемо.</p></article>
+      <article><span class="pillar-no">03</span><div class="pillar-icon">◎</div><h2>БУДИМО ГЛАС ПРОМЕНЕ</h2><p>Не задовољавам се постојећим стањем. Увек тражим нове путеве, нове идеје и начине да учиним друштво праведнијим и слободнијим.</p></article>
+    </section>
+
+    <section class="norm-intro norm-section" id="pocetak">
+      <div class="section-heading"><span class="eyebrow">01 / ГЛАС КОЈИ НЕ ПРИСТАЈЕ</span><h2>НИСАМ НАУЧИО<br/>ДА <em>ЋУТИМ.</em></h2></div>
+      <div class="intro-body"><p class="lead">Мој бунт започео је у најизазовнијим временима, у деведесетим годинама, када су политичка нестабилност и ауторитарни режими били најприсутнији. И до данас, та искра бунта није изгорела. Напротив, пламен је само постао снажнији.</p>
+      <p>Друштво у којем сам одрастао било је дубоко укорењено у нормама које су се често чиниле неприкосновеним, а ипак су биле извор многих проблема. То је било друштво у којем су материјални успех и површне вредности имали примат над људскошћу и истинским личним развојем. Сви око мене су били учени да буду послушни. Деца у школи, другови на улици, сви су следили оно што су им родитељи или учитељи говорили. Као да су им животне стазе већ биле исцртане – „слушај и све ће бити у реду“. Али ја нисам.</p>
+      <ul class="norm-checks"><li>Слепа послушност која гуши индивидуалност.</li><li>Материјализам који је заменио душу вредношћу новчаника.</li><li>Прича „тако мора“, „немој да се истичеш“, „ћути и ради“.</li><li>Док је већина ћутала, ја сам се питао.</li></ul></div>
+    </section>
+
+    <section class="norm-years">
+      <div class="years-number">25<span>ГОДИНА<br/>БОРБЕ</span></div>
+      <div class="years-copy"><span class="eyebrow">ОД 1996. ДО ДАНАС</span><h2>ЈЕДНА ИСКРА.<br/><em>МНОГО БИТАКА.</em></h2><p>Различити облици отпора, тражења истине и подизања свести. Пут који није увек био лак, али ме је научио да слобода почиње онда када човек одбије да престане да мисли својом главом.</p></div>
+      <div class="years-mark" aria-hidden="true">25</div>
+    </section>
+
+    <section class="norm-split norm-section">
+      <div class="split-visual visual-one"><span>ОД РЕЧИ<br/>ДО ДЕЛА</span><small>02 / ДЕЛОВАЊЕ</small></div>
+      <div class="split-copy"><span class="eyebrow">02 / ОД ПИТАЊА ДО ДЕЛОВАЊА</span><h2>НИСАМ СЕ БОРИО<br/>САМО <em>НА УЛИЦИ.</em></h2>
+        <p>Током тих година, свест о друштвеним и системским неправдама коју сам носио у себи, на неки начин, постала је мој начин живота.</p>
+        <p>Током тог пута, имао сам разне акције и ангажовања од 1996. до данас. У том периоду било је разних облика отпора. Нису то били само политички сукоби, нити само дешавања на улицама. Деловао сам и на интернет форумима, кроз ширење информација и мобилизацију људи. Борио сам се кроз протесте, кроз акције, кроз подизање свести.</p>
+        <p>Постојао је јасан осећај да не можемо само да променимо спољашње структуре без да променимо себе – без да променимо саму свест људи. Почео сам дубље да разматрам шта је оно што нас све кочи и који су механизми због којих смо као друштво спремни да прихватимо толико неправде. Свим тим акцијама стекао сам разумевање да сам, у ствари, био више активиста свести него било чега другог.</p>
+      </div>
+    </section>
+
+    <section class="norm-history norm-section">
+      <div class="history-copy"><span class="eyebrow">03 / ЦЕНА АУТЕНТИЧНОСТИ</span><h2>НИЈЕ МЕ ЗАУСТАВИЛО.<br/><em>УЧИНИЛО МЕ ЈЕ ЈАЧИМ.</em></h2>
+        <p class="lead">И баш те критике, тај отпор, нису ме зауставили. Штавише, подстакли су ме да будем јачи.</p>
+        <p>Било је ту и изолације, било је губитака – пријатељи који су нестали као да никада нису ни постојали, послови који су се распали као куће од карата. Било је и страхова – од физичке опасности, од губитка свега што сам стварао.</p>
+        <p>Али шта је то на крају све? Цена коју плаћаш да будеш свој, да не дозволиш да те газе, да не дозволиш да те убију изнутра, да те изједу бездушна правила. Није лако бити оно што јеси. Није лако раскинути са лаким и лажним, али сам изабрао да не будем ништа мање од онога што сам наумио.</p>
+        <p>Због свега тога, рекао сам: довољно. Борићу се за оно у шта верујем, против свих који покушавају да ми ускрате право на истину, против свих који желе да ми угурају у уста лаж. Против ауторитета који нас манипулишу и норми које не значе ништа осим да нас задрже на месту. Мој пут није био лак, али без тог бунта, без тог захтева за слободом, не бих био ни човек какав сам постао.</p>
+      </div>
+      <aside class="history-quote"><span>„</span><p>Није лако бити оно што јеси. Али не пристајем да будем било ко други.</p><small>ЛИЧНИ СТАВ</small></aside>
+    </section>
+
+    <section class="norm-manifesto">
+      <div><span class="eyebrow">04 / ПРОМЕНИМО ПРИЧУ</span><h2>ДОСТА ЛАЖНИХ<br/><em>ВРЕДНОСТИ!</em></h2></div>
+      <div class="manifesto-copy"><p class="lead">Људи се не рађају као послушне овце које само климају главом на све што им се каже. Такви постају јер их тако уче.</p><p>Од првог дана нас дресирају: „Ћути, слушај, не постављај питања. Буди добар, не таласај, не доводи у питање правила.“</p><div class="manifesto-line">ИМАЈ. РАДИ. СТИЧИ. ПОБЕДИ.</div><p>Данас нам сервирају причу која нас гуши. Али шта ако бисмо променили ту причу?</p></div>
+    </section>
+
+    <section class="norm-split norm-values norm-section">
+      <div class="split-copy"><span class="eyebrow">05 / ПОЈЕДИНАЦ И ДРУШТВО</span><h2>СНАЖНО ДРУШТВО<br/><em>ПОЧИЊЕ ОД ПОЈЕДИНЦА.</em></h2>
+        <p class="lead">Ако желимо да изградимо снажно друштво, морамо почети од појединца – али како када се све што нас окружује труди да нас угуши, да нас укалупи?</p>
+        <p>Да ли је уопште могуће да у оваквом систему млад човек израсте у слободног појединца, спремног да преузме одговорност за своје мисли и поступке? Или смо осуђени на генерације које ће се беспоговорно повиновати?</p>
+        <p>Ово су питања која морамо поставити гласно. Нећемо ћутати о стварима које не функционишу – породица, васпитање, образовање, све су то теме које треба да разоткријемо. Јер без снажног појединца нема снажног друштва. Време је да се ствари мењају – почињемо овде.</p>
+      </div>
+      <div class="split-visual visual-two"><span>МИСЛИ<br/>СВОЈОМ<br/>ГЛАВОМ.</span><small>СЛОБОДА ПОЧИЊЕ УНУТРА</small></div>
+    </section>
+
+    <section class="norm-ideas norm-section">
+      <div class="section-heading"><span class="eyebrow">06 / ВРЕДНОСТИ КОЈЕ БРАНИМ</span><h2>НЕ ПРИХВАТАМ ДА<br/><em>ЛАЖ ПОСТАНЕ МЕРА.</em></h2></div>
+      <div class="ideas-intro"><p class="lead">У свету у којем живимо, многи су несвесно прихватили принципе и идеје које се представљају као успех и срећа, а у стварности нас гурају дубље у празнину. Управо због тих усвојених вредности постајемо несрећнији и отуђенији, често ни не слутећи да смо сами себи највећи проблем.</p></div>
+      <div class="ideas-grid">
+        <article><b>01</b><h3>ЛАЖНИ СТАНДАРДИ</h3><p>Лажни стандарди лепоте диктирају ко смо и како треба да изгледамо, уместо да прихватимо разноликост и лепоту која долази изнутра.</p></article>
+        <article><b>02</b><h3>СИСТЕМ ПОТРОШЊЕ</h3><p>Систем који не слуша људе и види нас само као потрошаче, а не као индивидуе са стварним потребама и правима.</p></article>
+        <article><b>03</b><h3>ПРИТИСАК УКЛАПАЊА</h3><p>Притисак да будемо исти, да се уклопимо у облик који не одговара нашем истинском ја, само да бисмо били прихваћени.</p></article>
+        <article><b>04</b><h3>МАНИПУЛАЦИЈА</h3><p>Медији који манипулишу нашом свешћу, продају нам лажне идеале и подстичу нас да пратимо трендове уместо да размишљамо својом главом.</p></article>
+      </div>
+      <div class="norm-beliefs"><div><h3>Пасивност као врлина</h3><p>Када не постављамо питања, не ризикујемо проблеме.</p></div><div><h3>Послушност као начин опстанка</h3><p>Боље је слушати него критиковати.</p></div><div><h3>Прилагођавање као успех</h3><p>Ако се уклапаш, сигурнији си.</p></div><div><h3>Одговорност као терет</h3><p>Боље је препустити одлуке другима – они знају боље.</p></div></div>
+    </section>
+
+    <section class="norm-action">
+      <span class="eyebrow">07 / ОД ИДЕЈЕ ДО ПОЗИТИВНЕ ПРОМЕНЕ</span><h2>НЕ ЖЕЛИМ САМО ДА ГОВОРИМ.<br/><em>ЖЕЛИМ ДА ПОКРЕНЕМ.</em></h2>
+      <div class="action-grid">
+        <article><span>01</span><h3>КРЕИРАЊЕ ПОЗИТИВНИХ ПРИЧА</h3><p>Желим да мотивишем људе да предузму кораке ка позитивним променама у својој заједници. Свака интеракција има потенцијал да покрене позитиван ланац реакција. Уместо фокусирања на негативне аспекте, активно стварам позитивне приче.</p></article>
+        <article><span>02</span><h3>САРАДЊА ЗА ПОЗИТИВАН ИСХОД</h3><p>Свестан сам снаге у заједништву. Сарадња са брендовима, организацијама и појединцима који деле исту визију чини мој утицај још снажнијим. Кроз ова партнерства желим да градим мостове ка позитивним променама и инспиришем друге да се прикључе.</p></article>
+        <article><span>03</span><h3>ПОДРШКА ЕТИЧКИМ ИЗБОРИМА</h3><p>Подржаћемо оне који послују по етичким начелима и удружити се са компанијама које негују праве вредности. Али ћемо указати и на манипулације и злоупотребе друштва ради личне користи. Наш глас треба да направи разлику између оних који подржавају друштво и оних који га експлоатишу.</p></article>
+      </div>
+    </section>
+
+    <footer class="norm-end"><span class="eyebrow">МОЈ СТАВ. МОЈА БОРБА. МОЈА ОДГОВОРНОСТ.</span><h2>БУНТ НИЈЕ ЦИЉ.<br/><em>ПРОМЕНА ЈЕСТЕ.</em></h2><strong>СРЦЕМ СЕ ВОДИМ. НОРМЕ НЕ СЛЕДИМ.</strong><a href="../o-meni/">НАЗАД НА ЛИЧНУ ПРИЧУ ↗</a></footer>
   </main>
-
-  <script>
-    const bar = document.getElementById('fight-progress-bar');
-    const updateFightProgress = () => {
-      const max = document.documentElement.scrollHeight - window.innerHeight;
-      const progress = max > 0 ? (window.scrollY / max) * 100 : 0;
-      if (bar) bar.style.width = progress + '%';
-    };
-    window.addEventListener('scroll', updateFightProgress, { passive: true });
-    window.addEventListener('resize', updateFightProgress);
-    updateFightProgress();
-  </script>
-
   <style>
-    :global(html){scroll-behavior:smooth;scroll-snap-type:y mandatory;background:#101114}
-    :global(body){background:#101114}
-    .fight-page{--fight-bg:#101114;--fight-text:#f3f1ed;--fight-muted:#aaa9a5;--fight-red:#e3424d;color:var(--fight-text);background:radial-gradient(ellipse at 80% 12%,#e3424d1c,transparent 34rem),var(--fight-bg)}
-    .fight-progress{position:fixed;z-index:40;top:0;left:0;width:100%;height:3px;pointer-events:none}
-    .fight-progress span{display:block;width:0;height:100%;background:var(--fight-red);transition:width .12s linear}
-    .fight-screen{min-height:100svh;min-height:100dvh;position:relative;display:flex;align-items:center;justify-content:center;padding:100px max(24px,calc((100vw - 900px)/2)) 90px;overflow:hidden;scroll-snap-align:start;scroll-snap-stop:always;border-bottom:1px solid #ffffff0a;isolation:isolate}
-    .fight-screen:nth-of-type(even){background:#ffffff06}
-    .fight-screen-cover{background:#09090b}
-    .fight-hero-image{position:absolute;z-index:-2;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%;filter:grayscale(100%) contrast(1.12) brightness(.58)}
-    .fight-hero-shade{position:absolute;z-index:-1;inset:0;background:linear-gradient(90deg,#09090bf2 0%,#09090bbd 50%,#09090b45 100%),linear-gradient(0deg,#09090bf2 0%,transparent 68%)}
-    .fight-content{width:min(100%,760px);margin:auto}
-    .fight-eyebrow{display:flex;align-items:center;gap:12px;margin:0 0 23px;color:var(--fight-red);font-size:10px;font-weight:850;letter-spacing:.2em}
-    .fight-eyebrow span{width:27px;height:1px;background:var(--fight-red)}
-    .fight-screen h1,.fight-screen h2{max-width:820px;margin:0 0 27px;color:var(--fight-text);font:850 clamp(37px,6.8vw,76px)/1.02 Manrope,sans-serif;letter-spacing:-.065em;text-transform:uppercase}
-    .fight-screen-cover h1{font-size:clamp(48px,9vw,100px);line-height:.98}
-    .fight-screen h1 em,.fight-screen h2 em{color:var(--fight-red);font-style:normal}
-    .fight-paragraph{max-width:700px;margin:0 0 15px;color:#d1cfcb;font:400 clamp(15px,1.7vw,18px)/1.75 Manrope,sans-serif}
-    .fight-screen blockquote{max-width:700px;margin:28px 0 0;padding:5px 0 5px 21px;border-left:2px solid var(--fight-red);color:var(--fight-text);font:750 clamp(20px,3vw,29px)/1.35 Manrope,sans-serif;letter-spacing:-.035em}
-    .fight-scroll-cue{display:inline-flex;align-items:center;gap:12px;margin-top:34px;color:var(--fight-muted);font-size:9px;font-weight:800;letter-spacing:.18em}
-    .fight-scroll-cue b{color:var(--fight-red);font-size:19px;font-weight:400}
-    .fight-chapter{position:absolute;left:max(24px,calc((100vw - 900px)/2));bottom:29px;color:#858487;font-size:9px;font-weight:800;letter-spacing:.16em}
-    .fight-chapter i{padding:0 7px;color:var(--fight-red);font-style:normal}
-    .fight-screen-ending h2{font-size:clamp(43px,7.5vw,82px)}
-    .fight-screen-ending blockquote{font-size:clamp(25px,4vw,38px)}
-    .fight-final-line{margin:28px 0 0;color:var(--fight-red);font:900 clamp(32px,6vw,62px)/1 Manrope,sans-serif;letter-spacing:-.06em;text-transform:uppercase}
-    @media(max-width:700px){
-      .fight-screen{padding:92px 24px 82px}
-      .fight-hero-shade{background:linear-gradient(0deg,#09090bf5 0%,#09090bbd 55%,#09090b40 100%)}
-      .fight-hero-image{object-position:center}
-      .fight-screen h1,.fight-screen h2{margin-bottom:22px;font-size:clamp(33px,9vw,49px);line-height:1.04}
-      .fight-screen-cover h1{font-size:clamp(46px,12.5vw,66px);line-height:.99}
-      .fight-paragraph{font-size:15px;line-height:1.68;margin-bottom:12px}
-      .fight-screen blockquote{margin-top:21px;padding-left:16px;font-size:21px}
-      .fight-eyebrow{margin-bottom:18px;font-size:9px}
-      .fight-chapter{left:24px;bottom:23px;font-size:8px}
-      .fight-screen-ending h2{font-size:clamp(39px,10vw,58px)}
-      .fight-final-line{font-size:clamp(31px,8vw,44px)}
-    }
-    @media(max-height:700px) and (min-width:701px){
-      .fight-screen{padding-top:78px;padding-bottom:70px}
-      .fight-screen h1,.fight-screen h2{font-size:clamp(34px,5vw,58px);margin-bottom:18px}
-      .fight-paragraph{font-size:14px;line-height:1.55;margin-bottom:9px}
-      .fight-screen blockquote{margin-top:17px;font-size:21px}
-    }
-    @media(prefers-reduced-motion:reduce){:global(html){scroll-behavior:auto}.fight-progress span{transition:none}}
+    .norm-page{--bg:#111013;--panel:#1b252f;--yellow:#f8f812;--gold:#b19540;--line:#393e3f;--white:#f7f7f4;--muted:#b9b9b7;background:var(--bg);color:var(--white);overflow:hidden;font-family:inherit}
+    .norm-page *{box-sizing:border-box}.norm-page .eyebrow{display:block;color:var(--yellow);font-size:10px;font-weight:800;letter-spacing:.19em;line-height:1.6}
+    .norm-hero{min-height:680px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:35px;padding:90px max(26px,calc((100vw - 1120px)/2));position:relative;background:radial-gradient(ellipse at 78% 48%,#393e3f 0%,#202126 28%,#111013 67%)}
+    .norm-hero-copy{position:relative;z-index:2;max-width:610px}.norm-hero h1{font-size:clamp(55px,7.4vw,100px);font-weight:900;letter-spacing:-.075em;line-height:.88;margin:27px 0 25px}.norm-hero h1 span{color:var(--yellow)}.norm-hero-copy>p{max-width:530px;color:#dededb;font-size:15px;line-height:1.9}.norm-link{display:inline-flex;align-items:center;gap:28px;margin-top:26px;padding:14px 0;border-bottom:1px solid var(--yellow);font-size:10px;font-weight:850;letter-spacing:.14em}.norm-link b{color:var(--yellow);font-size:19px}
+    .norm-hero-art{height:470px;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}.art-ring{position:absolute;width:min(36vw,420px);aspect-ratio:1;border:1px solid #f8f81265;border-radius:50%;box-shadow:0 0 0 42px #f8f81208,0 0 0 85px #f8f81205}.art-ring:after{content:'';position:absolute;inset:14%;border:1px solid #ffffff24;border-radius:50%}.art-line{position:absolute;width:130%;height:1px;background:#f8f81275;transform:rotate(-32deg)}.art-word{position:relative;font-size:clamp(45px,6vw,78px);font-weight:900;line-height:.88;letter-spacing:-.07em;text-align:center;text-shadow:0 8px 40px #000}.art-index{position:absolute;right:0;bottom:12px;color:#aaa;font-size:9px;letter-spacing:.16em}
+    .norm-pillars{display:grid;grid-template-columns:repeat(3,1fr);background:var(--line);gap:1px;border-block:1px solid var(--line)}.norm-pillars article{position:relative;min-height:245px;padding:34px max(24px,calc((100vw - 1120px)/6));background:var(--panel)}.pillar-no{position:absolute;right:25px;top:25px;color:#ffffff50;font-size:10px}.pillar-icon{color:var(--yellow);font-size:28px;height:40px}.norm-pillars h2{font-size:14px;line-height:1.4;letter-spacing:.01em;margin:15px 0 10px}.norm-pillars p{max-width:300px;color:#c5c7c8;font-size:12px;line-height:1.8;margin:0}
+    .norm-section{padding:105px max(26px,calc((100vw - 1060px)/2))}.norm-intro{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;background:#f5f5f2;color:#171719}.norm-intro .eyebrow,.norm-ideas .eyebrow{color:#8b762e}.section-heading h2,.split-copy h2,.history-copy h2,.norm-ideas h2{font-size:clamp(40px,5.6vw,68px);font-weight:900;line-height:.98;letter-spacing:-.07em;margin:22px 0}.section-heading h2 em,.split-copy h2 em,.history-copy h2 em,.norm-ideas h2 em{color:#a58b37;font-style:normal}.intro-body{max-width:650px}.intro-body p,.split-copy p,.history-copy p,.ideas-intro p{font-size:14px;line-height:1.95;color:#55565a;margin:0 0 19px}.intro-body .lead,.split-copy .lead,.history-copy .lead,.ideas-intro .lead{font-size:17px;line-height:1.8;color:#222}.norm-checks{list-style:none;padding:0;margin:28px 0 0}.norm-checks li{padding:13px 0;border-bottom:1px solid #d5d5d0;font-size:13px;color:#303136}.norm-checks li:before{content:'✓';color:#9b842e;font-weight:900;margin-right:13px}
+    .norm-years{position:relative;display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:60px;min-height:370px;padding:65px max(26px,calc((100vw - 1060px)/2));background:var(--panel);overflow:hidden}.years-number{display:flex;align-items:center;gap:18px;color:var(--yellow);font-size:clamp(100px,16vw,190px);font-weight:900;letter-spacing:-.1em;line-height:.8}.years-number span{font-size:12px;line-height:1.4;letter-spacing:.12em;color:#fff}.years-copy{position:relative;z-index:2;max-width:500px}.years-copy h2{font-size:clamp(35px,4.5vw,54px);line-height:.98;letter-spacing:-.06em;margin:16px 0}.years-copy h2 em{color:var(--yellow);font-style:normal}.years-copy p{font-size:13px;line-height:1.8;color:#c6c8c9}.years-mark{position:absolute;right:-25px;bottom:-125px;color:#ffffff05;font-size:390px;font-weight:900;line-height:1;letter-spacing:-.12em}
+    .norm-split{display:grid;grid-template-columns:.9fr 1.1fr;gap:75px;align-items:center;background:#111013}.split-visual{min-height:530px;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;background:linear-gradient(145deg,#303941,#111013 72%);border:1px solid #ffffff12}.split-visual:before,.split-visual:after{content:'';position:absolute;width:75%;aspect-ratio:1;border:1px solid #f8f81248;border-radius:50%}.split-visual:after{width:52%;border-color:#ffffff24}.split-visual>span{position:relative;z-index:1;font-size:clamp(38px,5vw,64px);font-weight:900;line-height:.9;letter-spacing:-.07em;text-align:center;color:var(--yellow)}.split-visual small{position:absolute;left:25px;bottom:23px;font-size:9px;letter-spacing:.17em;color:#bfc0c0}.split-copy{max-width:580px}.split-copy h2{font-size:clamp(37px,4.6vw,58px)}.split-copy p,.history-copy p{color:#c4c4c3}.split-copy .lead,.history-copy .lead{color:#fff}
+    .norm-history{display:grid;grid-template-columns:1.25fr .75fr;gap:75px;align-items:center;background:#f5f5f2;color:#171719}.history-copy h2{font-size:clamp(38px,5vw,60px)}.history-copy p{color:#55565a}.history-copy .lead{color:#242424}.history-quote{padding:35px;background:var(--panel);min-height:300px;display:flex;flex-direction:column;justify-content:center}.history-quote>span{font-size:85px;line-height:.7;color:var(--yellow)}.history-quote p{font-size:clamp(22px,3vw,34px);line-height:1.3;font-weight:800;letter-spacing:-.04em}.history-quote small{font-size:9px;letter-spacing:.18em;color:var(--yellow)}
+    .norm-manifesto{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center;padding:100px max(26px,calc((100vw - 1060px)/2));background:var(--yellow);color:#111013}.norm-manifesto .eyebrow{color:#444400}.norm-manifesto h2{font-size:clamp(45px,6vw,75px);line-height:.93;letter-spacing:-.075em;margin:22px 0}.norm-manifesto h2 em{color:#5d501a;font-style:normal}.manifesto-copy p{font-size:14px;line-height:1.9;max-width:500px}.manifesto-copy .lead{font-size:18px;font-weight:650;line-height:1.7}.manifesto-line{padding:18px 0;margin:22px 0;border-block:1px solid #11101355;font-size:clamp(19px,2.7vw,31px);font-weight:900;letter-spacing:-.04em}
+    .norm-values{grid-template-columns:1.15fr .85fr;background:#111013}.norm-values .split-visual{min-height:490px;background:radial-gradient(circle at center,#39434b,#171a1d 60%,#111013)}.norm-values .split-visual>span{font-size:clamp(45px,6vw,74px)}
+    .norm-ideas{background:#f5f5f2;color:#171719}.ideas-intro{max-width:760px;margin:0 0 35px auto}.ideas-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:#d5d5d0;border:1px solid #d5d5d0}.ideas-grid article{padding:28px;background:#fff}.ideas-grid b{color:#9b842e;font-size:10px}.ideas-grid h3{font-size:14px;margin:15px 0 8px}.ideas-grid p,.norm-beliefs p{font-size:12px;line-height:1.8;color:#5a5a5a;margin:0}.norm-beliefs{display:grid;grid-template-columns:repeat(4,1fr);gap:25px;margin-top:38px;padding-top:30px;border-top:1px solid #d1d1ca}.norm-beliefs h3{font-size:13px;margin:0 0 8px}
+    .norm-action{padding:95px max(26px,calc((100vw - 1060px)/2));background:var(--panel)}.norm-action h2{font-size:clamp(37px,5.2vw,62px);line-height:1;letter-spacing:-.07em;margin:22px 0 40px}.norm-action h2 em{color:var(--yellow);font-style:normal}.action-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}.action-grid article{padding-top:22px;border-top:1px solid #ffffff35}.action-grid article>span{font-size:10px;color:var(--yellow)}.action-grid h3{font-size:13px;line-height:1.5;margin:17px 0 12px}.action-grid p{font-size:12px;line-height:1.85;color:#c4c6c7;margin:0}
+    .norm-end{text-align:center;padding:90px 24px 100px;background:radial-gradient(ellipse at 50% 0,#30383d,#111013 65%)}.norm-end h2{font-size:clamp(43px,6vw,75px);line-height:.98;letter-spacing:-.07em;margin:25px 0}.norm-end h2 em{color:var(--yellow);font-style:normal}.norm-end strong{display:block;font-size:10px;letter-spacing:.17em}.norm-end>a{display:inline-block;margin-top:30px;padding:14px 0;border-bottom:1px solid var(--yellow);font-size:9px;font-weight:800;letter-spacing:.15em}
+    @media(max-width:760px){.norm-hero{min-height:auto;grid-template-columns:1fr;padding:85px 23px 50px;gap:0}.norm-hero h1{font-size:clamp(55px,14vw,85px)}.norm-hero-art{height:210px;margin-top:5px}.art-ring{width:190px}.art-word{font-size:43px}.art-index{right:5px;bottom:5px}.norm-pillars{grid-template-columns:1fr}.norm-pillars article{min-height:0;padding:25px 23px}.norm-section{padding:70px 23px}.norm-intro,.norm-split,.norm-history,.norm-manifesto,.norm-values{grid-template-columns:1fr;gap:30px}.section-heading h2,.split-copy h2,.history-copy h2,.norm-ideas h2{font-size:clamp(40px,10vw,57px)}.norm-intro .section-heading{margin-bottom:0}.norm-years{grid-template-columns:1fr;gap:25px;padding:48px 23px}.years-number{font-size:120px}.years-mark{font-size:250px;bottom:-80px}.split-visual{min-height:300px;order:0}.norm-values .split-visual{order:2;min-height:300px}.split-copy{order:1}.norm-manifesto{padding:70px 23px;gap:12px}.norm-beliefs{grid-template-columns:repeat(2,1fr);gap:22px}.norm-action{padding:70px 23px}.action-grid{grid-template-columns:1fr;gap:25px}.norm-end{padding:70px 20px 80px}}
+    @media(prefers-reduced-motion:no-preference){.norm-link,.norm-end>a{transition:color .2s,border-color .2s}.norm-link:hover,.norm-end>a:hover{color:var(--yellow)}}
   </style>
 </BaseLayout>
